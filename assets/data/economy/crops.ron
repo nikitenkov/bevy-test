@@ -1,0 +1,65 @@
+(
+    crops: [
+        (
+            id: "barley",
+            label: "Barley",
+            unlock: Some("cultivation"),
+            field_label: "Barley Field",
+            seed_resource: "barley_grain",
+            seed_per_cell: 1,
+            min_field_area: 4,
+            max_field_area: 24,
+            harvest_resource: "barley_sheaf",
+            yield_per_cell: 6,
+            untended_yield_percent: 75,
+            presentation_id: Some("barley_field"),
+            work: [
+                (
+                    kind: plowing,
+                    seasons: [Spring],
+                    duration_hours: Some(0.5),
+                    required_tool: Some(
+                        "primitive_spud",
+                    ),
+                    presentation_id: Some("plowed"),
+                ),
+                (
+                    kind: sowing,
+                    seasons: [Spring],
+                    duration_hours: Some(0.75),
+                    required_tool: Some(
+                        "primitive_spud",
+                    ),
+                    presentation_id: Some("sown"),
+                ),
+                (
+                    kind: tending,
+                    seasons: [Summer],
+                    duration_hours: Some(0.5),
+                    required_tool: Some(
+                        "primitive_spud",
+                    ),
+                    presentation_id: Some("sprouting"),
+                ),
+                (
+                    kind: harvesting,
+                    seasons: [Autumn],
+                    duration_hours: Some(1.0),
+                    required_tool: Some(
+                        "primitive_spud",
+                    ),
+                    presentation_id: Some(
+                        "ready_to_harvest",
+                    ),
+                ),
+                (
+                    kind: inactive,
+                    seasons: [Winter],
+                    duration_hours: None,
+                    required_tool: None,
+                    presentation_id: Some("fallow"),
+                ),
+            ],
+        ),
+    ],
+)

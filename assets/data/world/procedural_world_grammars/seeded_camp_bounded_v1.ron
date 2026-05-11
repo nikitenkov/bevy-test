@@ -1,0 +1,415 @@
+ProceduralWorldGrammarAsset(
+    id: "seeded_camp_bounded_v1",
+    label: "Seeded camp bounded world grammar (v1)",
+    description: "Reusable bounded seeded-camp grammar vocabulary for composing representative river, shoreline, and highland-pass worlds from authored topology families, ecology bands, and pacing identities.",
+    ecology_bands: [
+        GrammarEcologyBandAsset(
+            id: "temperate_lowland_autumn_v1",
+            label: "Temperate lowland autumn",
+            biome: "temperate_lowland",
+            climate: "single_climate_autumn",
+            tags: [
+                "bounded",
+                "seeded_camp",
+                "autumn_start",
+            ],
+        ),
+    ],
+    pacing_knobs: [
+        GrammarPacingKnobAsset(
+            id: "balanced_seeded_camp_opening_v1",
+            label: "Balanced seeded-camp opening",
+            description: "Classic seeded-camp pacing with nearby renewable food and wood, readable midrange foraging, and a farther stone pull.",
+            tags: ["balanced", "seeded_camp"],
+        ),
+        GrammarPacingKnobAsset(
+            id: "forager_bias_opening_v1",
+            label: "Forager-biased opening",
+            description: "Richer nearby food pacing for calmer first-winter pressure while preserving bounded camp constraints.",
+            tags: [
+                "forager_bias",
+                "food_forward",
+            ],
+            resource_bands: [
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_berries,
+                    amount_per_node: 8,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_fishing,
+                    amount_per_node: 12,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: farther_berries,
+                    amount_per_node: 8,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: farther_fishing,
+                    amount_per_node: 10,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_fallen_timber,
+                    amount_per_node: 40,
+                ),
+            ],
+            wildlife: Some(
+                GrammarWildlifePacingAsset(
+                    density_per_100_cells: Some(1.4),
+                ),
+            ),
+        ),
+        GrammarPacingKnobAsset(
+            id: "long_haul_material_pressure_v1",
+            label: "Long-haul material pressure",
+            description: "Leaner nearby salvage with stronger farther material pulls and faster pressure to leave the starting camp.",
+            tags: [
+                "long_haul_materials",
+                "lean_opening",
+            ],
+            resource_bands: [
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_sticks,
+                    amount_per_node: 28,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_fallen_timber,
+                    amount_per_node: 32,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_berries,
+                    amount_per_node: 4,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: nearby_fishing,
+                    amount_per_node: 6,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: farther_sticks,
+                    amount_per_node: 64,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: farther_fallen_timber,
+                    amount_per_node: 44,
+                ),
+                GrammarResourceBandAmountAsset(
+                    kind: far_stone_ridge,
+                    amount_per_node: 84,
+                ),
+            ],
+            wildlife: Some(
+                GrammarWildlifePacingAsset(
+                    density_per_100_cells: Some(1.2),
+                    min_distance_from_clearing: Some(11),
+                ),
+            ),
+        ),
+    ],
+    worlds: [
+        GrammarWorldAsset(
+            id: "rich_bounded_v1",
+            label: "Rich bounded landscape (v1)",
+            landscape_archetype_id: "rich_bounded_v1",
+            geography_summary: "Balanced bounded river with split forest approaches and steady early hauling",
+            topology_family_ids: [
+                "bounded_watercourses_v1",
+                "center_left_seeded_camp_v1",
+                "split_forest_edges_v1",
+                "generated_mineral_ridges_v1",
+            ],
+            region_graph: Some(
+                GrammarRegionGraphAsset(
+                    policy_id: "bounded-river-region-graph-v1",
+                    regions: [
+                        GrammarRegionNodeAsset(
+                            id: "opening_basin",
+                            label: "Opening Basin",
+                            role: starter_basin,
+                            scale_band: opening,
+                            tags: [
+                                "player_start",
+                                "seeded_camp",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "outer_resource_front",
+                            label: "Outer Resource Front",
+                            role: resource_front,
+                            scale_band: local,
+                            tags: [
+                                "forest_edge",
+                                "nearby_food",
+                                "nearby_wood",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "stone_ridge_front",
+                            label: "Stone Ridge Front",
+                            role: landmark_front,
+                            scale_band: regional,
+                            tags: [
+                                "stone",
+                                "long_haul_materials",
+                            ],
+                        ),
+                    ],
+                    connections: [
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "opening_basin",
+                            to_region_id: "outer_resource_front",
+                            intent: opening_access,
+                            tags: [
+                                "early_route",
+                            ],
+                        ),
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "outer_resource_front",
+                            to_region_id: "stone_ridge_front",
+                            intent: resource_route,
+                            tags: [
+                                "material_pull",
+                            ],
+                        ),
+                    ],
+                ),
+            ),
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+            pacing_knob_ids: [
+                "balanced_seeded_camp_opening_v1",
+            ],
+            tags: [
+                "bounded",
+                "river",
+                "balanced",
+            ],
+        ),
+        GrammarWorldAsset(
+            id: "shoreline_shelf_bounded_v1",
+            label: "Shoreline shelf bounded landscape (v1)",
+            landscape_archetype_id: "shoreline_shelf_bounded_v1",
+            geography_summary: "Water-led shoreline shelf with nearby food and open meadow build space",
+            topology_family_ids: [
+                "shoreline_shelf_watercourses_v1",
+                "shoreline_shelf_seeded_camp_v1",
+                "split_forest_edges_v1",
+                "generated_mineral_ridges_v1",
+            ],
+            region_graph: Some(
+                GrammarRegionGraphAsset(
+                    policy_id: "shoreline-shelf-region-graph-v1",
+                    regions: [
+                        GrammarRegionNodeAsset(
+                            id: "shore_opening_basin",
+                            label: "Shore Opening Basin",
+                            role: starter_basin,
+                            scale_band: opening,
+                            tags: [
+                                "player_start",
+                                "shoreline",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "forager_waterfront",
+                            label: "Forager Waterfront",
+                            role: resource_front,
+                            scale_band: local,
+                            tags: [
+                                "food_forward",
+                                "water_access",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "outer_meadow_ridge",
+                            label: "Outer Meadow Ridge",
+                            role: landmark_front,
+                            scale_band: regional,
+                            tags: [
+                                "stone",
+                                "meadow_edge",
+                            ],
+                        ),
+                    ],
+                    connections: [
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "shore_opening_basin",
+                            to_region_id: "forager_waterfront",
+                            intent: opening_access,
+                            tags: [
+                                "shore_route",
+                            ],
+                        ),
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "forager_waterfront",
+                            to_region_id: "outer_meadow_ridge",
+                            intent: landmark_route,
+                            tags: [
+                                "material_pull",
+                            ],
+                        ),
+                    ],
+                ),
+            ),
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+            pacing_knob_ids: ["forager_bias_opening_v1"],
+            tags: [
+                "bounded",
+                "shoreline",
+                "forager",
+            ],
+        ),
+        GrammarWorldAsset(
+            id: "highland_pass_bounded_v1",
+            label: "Highland pass bounded landscape (v1)",
+            landscape_archetype_id: "highland_pass_bounded_v1",
+            geography_summary: "Highland pass with longer-haul approach lanes and a farther ridge pull",
+            topology_family_ids: [
+                "bounded_watercourses_v1",
+                "center_left_seeded_camp_v1",
+                "lateral_approach_corridors_v1",
+                "pass_shelf_highlands_v1",
+            ],
+            region_graph: Some(
+                GrammarRegionGraphAsset(
+                    policy_id: "highland-pass-region-graph-v1",
+                    regions: [
+                        GrammarRegionNodeAsset(
+                            id: "pass_opening_basin",
+                            label: "Pass Opening Basin",
+                            role: starter_basin,
+                            scale_band: opening,
+                            tags: [
+                                "player_start",
+                                "seeded_camp",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "lateral_forest_gate",
+                            label: "Lateral Forest Gate",
+                            role: traversal_gate,
+                            scale_band: local,
+                            tags: [
+                                "approach_lane",
+                                "forest_edge",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "highland_ridge_front",
+                            label: "Highland Ridge Front",
+                            role: landmark_front,
+                            scale_band: regional,
+                            tags: [
+                                "stone",
+                                "long_haul_materials",
+                            ],
+                        ),
+                        GrammarRegionNodeAsset(
+                            id: "far_pass_edge",
+                            label: "Far Pass Edge",
+                            role: boundary,
+                            scale_band: world_edge,
+                            tags: [
+                                "bounded",
+                                "pass_edge",
+                            ],
+                        ),
+                    ],
+                    connections: [
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "pass_opening_basin",
+                            to_region_id: "lateral_forest_gate",
+                            intent: opening_access,
+                            tags: [
+                                "early_route",
+                            ],
+                        ),
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "lateral_forest_gate",
+                            to_region_id: "highland_ridge_front",
+                            intent: traversal_spine,
+                            tags: [
+                                "long_haul_route",
+                            ],
+                        ),
+                        GrammarRegionConnectionIntentAsset(
+                            from_region_id: "highland_ridge_front",
+                            to_region_id: "far_pass_edge",
+                            intent: boundary_transition,
+                            tags: [
+                                "world_edge",
+                            ],
+                        ),
+                    ],
+                ),
+            ),
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+            pacing_knob_ids: [
+                "long_haul_material_pressure_v1",
+            ],
+            tags: [
+                "bounded",
+                "highland_pass",
+                "long_haul_materials",
+            ],
+        ),
+    ],
+    selectors: [
+        GrammarSelectorAsset(
+            id: "all_bounded_worlds_v1",
+            label: "All bounded seeded-camp worlds",
+            description: "The representative bounded seeded-camp world set covering river, shoreline, and pass-biased starts.",
+            world_ids: [
+                "rich_bounded_v1",
+                "shoreline_shelf_bounded_v1",
+                "highland_pass_bounded_v1",
+            ],
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+        ),
+        GrammarSelectorAsset(
+            id: "forager_shore_worlds_v1",
+            label: "Forager shore worlds",
+            description: "Shoreline and river-adjacent bounded worlds for starts biased toward nearby food access.",
+            world_ids: [
+                "shoreline_shelf_bounded_v1",
+                "rich_bounded_v1",
+            ],
+            pacing_knob_ids: ["forager_bias_opening_v1"],
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+        ),
+        GrammarSelectorAsset(
+            id: "ridge_push_worlds_v1",
+            label: "Ridge push worlds",
+            description: "River and highland-pass bounded worlds for starts with stronger material-hauling pressure.",
+            world_ids: [
+                "rich_bounded_v1",
+                "highland_pass_bounded_v1",
+            ],
+            pacing_knob_ids: [
+                "long_haul_material_pressure_v1",
+            ],
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+        ),
+        GrammarSelectorAsset(
+            id: "rich_bounded_only_v1",
+            label: "Rich bounded migration fixture",
+            description: "Single-world migration fixture for tests and deterministic reproduction of the classic rich bounded opening.",
+            world_ids: ["rich_bounded_v1"],
+            pacing_knob_ids: [
+                "balanced_seeded_camp_opening_v1",
+            ],
+            ecology_band_ids: [
+                "temperate_lowland_autumn_v1",
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,49 @@
+(
+    capabilities: [
+        (
+            id: "shelter",
+            registration: (
+                kind: "declarative_data_copy",
+                authored_payload: "shelter",
+                component: "shelter_capacity",
+            ),
+        ),
+        (
+            id: "public_storage",
+            registration: (
+                kind: "custom",
+                handler: "public_storage",
+            ),
+        ),
+        (
+            id: "workstation",
+            registration: (
+                kind: "custom",
+                handler: "workstation",
+            ),
+        ),
+        (
+            id: "enterable",
+            registration: (
+                kind: "declarative_marker",
+                component: "enterable",
+            ),
+        ),
+        (
+            id: "rest_quality",
+            registration: (
+                kind: "declarative_data_copy",
+                authored_payload: "rest_quality",
+                component: "rest_quality",
+            ),
+        ),
+        (
+            id: "rest_spots",
+            registration: (
+                kind: "declarative_data_copy",
+                authored_payload: "rest_spots",
+                component: "rest_spots",
+            ),
+        ),
+    ],
+)

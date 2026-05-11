@@ -1,0 +1,7 @@
+(
+    placeholder: (
+        image_path: "icons/resources/placeholder.png",
+        profile: "resource_placeholder",
+    ),
+    icons: [],
+)

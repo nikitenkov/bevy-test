@@ -1,0 +1,106 @@
+(
+    purposes: [
+        (
+            key: "harvest_source",
+            trace_label: "HarvestSource",
+            kind: Source,
+            validation_rule: "harvest_source",
+        ),
+        (
+            key: "hunt_target",
+            trace_label: "HuntTarget",
+            kind: Source,
+            validation_rule: "hunt_target",
+        ),
+        (
+            key: "food_source",
+            trace_label: "FoodSource",
+            kind: Source,
+            validation_rule: "inventory_source",
+        ),
+        (
+            key: "seed_source",
+            trace_label: "SeedSource",
+            kind: Source,
+            validation_rule: "inventory_source",
+        ),
+        (
+            key: "public_storage_source",
+            trace_label: "PublicStorageSource",
+            kind: Source,
+            validation_rule: "inventory_source",
+        ),
+        (
+            key: "tool_source",
+            trace_label: "ToolSource",
+            kind: Source,
+            validation_rule: "inventory_source",
+        ),
+        (
+            key: "public_storage_capacity",
+            trace_label: "PublicStorageCapacity",
+            kind: Destination,
+            validation_rule: "public_storage_capacity",
+        ),
+        (
+            key: "construction_demand",
+            trace_label: "ConstructionDemand",
+            kind: Destination,
+            validation_rule: "construction_demand",
+        ),
+        (
+            key: "workstation_input_demand",
+            trace_label: "WorkstationInputDemand",
+            kind: Destination,
+            validation_rule: "workstation_input_demand",
+        ),
+        (
+            key: "workbench_input_demand",
+            trace_label: "WorkbenchInputDemand",
+            kind: Destination,
+            validation_rule: "workbench_input_demand",
+        ),
+        (
+            key: "recipe_input_source",
+            trace_label: "RecipeInputSource",
+            kind: Source,
+            validation_rule: "recipe_input_source",
+        ),
+        (
+            key: "workbench_input_source",
+            trace_label: "WorkbenchInputSource",
+            kind: Source,
+            validation_rule: "workbench_input_source",
+        ),
+        (
+            key: "completed_workbench_output_source",
+            trace_label: "CompletedWorkbenchOutputSource",
+            kind: Source,
+            validation_rule: "completed_workbench_output_source",
+        ),
+        (
+            key: "recipe_output_capacity",
+            trace_label: "RecipeOutputCapacity",
+            kind: Destination,
+            validation_rule: "recipe_output_capacity",
+        ),
+        (
+            key: "work_order_output_capacity",
+            trace_label: "WorkOrderOutputCapacity",
+            kind: Destination,
+            validation_rule: "work_order_output_capacity",
+        ),
+        (
+            key: "workbench_unload_output_capacity",
+            trace_label: "WorkbenchUnloadOutputCapacity",
+            kind: Destination,
+            validation_rule: "workbench_unload_output_capacity",
+        ),
+        (
+            key: "workstation_output_source",
+            trace_label: "WorkstationOutputSource",
+            kind: Source,
+            validation_rule: "workstation_output_source",
+        ),
+    ],
+)

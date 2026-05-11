@@ -1,0 +1,14 @@
+ProceduralStartPresetAsset(
+    id: "forager_shore_v1",
+    label: "Bounded start - Forager shore",
+    description: "A richer food opening across shoreline-shelf and river-adjacent bounded profiles with stronger nearby fishing and berries, lighter first-wave salvage pressure, and a calmer first winter ramp.",
+    world_grammar: WorldGrammarSelectionAsset(
+        grammar_id: "seeded_camp_bounded_v1",
+        selector_id: "forager_shore_worlds_v1",
+    ),
+    start_policy_id: "seeded_camp_v1",
+    map_name: "Generated Forager Shore",
+    starting_season: Autumn,
+    default_seed_policy: Fixed(7),
+    retry_policy: RetryPolicyAsset(max_attempts: 3),
+)

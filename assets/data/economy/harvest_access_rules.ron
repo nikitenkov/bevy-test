@@ -1,0 +1,16 @@
+(
+    rules: [
+        (
+            family: "fringe",
+            id: "adjacent_walkable",
+            label: "Adjacent Walkable",
+            blocker_kind: "walkable",
+        ),
+        (
+            family: "fringe",
+            id: "shoreline_bank",
+            label: "Shoreline Bank",
+            blocker_kind: "shoreline",
+        ),
+    ],
+)

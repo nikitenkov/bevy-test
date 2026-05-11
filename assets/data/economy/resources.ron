@@ -1,0 +1,464 @@
+(
+    resources: [
+        (
+            id: "berries",
+            label: "Berries",
+            family: "food",
+            concepts: ["fresh_harvest_food"],
+            semantics: [
+                "fresh_edible",
+                "renewable_food",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 120),
+            ),
+            ui: (source_mix_order: Some(0)),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "apples",
+            label: "Apples",
+            family: "food",
+            concepts: ["fresh_harvest_food"],
+            semantics: [
+                "fresh_edible",
+                "renewable_food",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 120),
+            ),
+            ui: (source_mix_order: Some(1)),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "raw_fish",
+            label: "Raw Fish",
+            family: "food",
+            concepts: ["renewable_raw_food"],
+            semantics: [
+                "raw_ingredient",
+                "convertible_food_potential",
+                "renewable_food",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 240),
+            ),
+            ui: (source_mix_order: Some(2)),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "raw_meat",
+            label: "Raw Meat",
+            family: "food",
+            concepts: ["finite_raw_food"],
+            semantics: [
+                "raw_ingredient",
+                "convertible_food_potential",
+                "finite_food",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 240),
+            ),
+            ui: (source_mix_order: Some(3)),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "cooked_fish",
+            label: "Cooked Fish",
+            family: "food",
+            semantics: ["fresh_edible"],
+            spoilage: Some(
+                (shelf_life_hours: 720),
+            ),
+            ui: (
+                stock_summary_order: Some(2),
+            ),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "cooked_meat",
+            label: "Cooked Meat",
+            family: "food",
+            semantics: ["fresh_edible"],
+            spoilage: Some(
+                (shelf_life_hours: 720),
+            ),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "barley_grain",
+            label: "Barley Grain",
+            compact_label: Some("Grain"),
+            summary_label: Some("Barley Grain"),
+            family: "food",
+            concepts: [
+                "threshed_grain",
+                "cookable_grain",
+                "millable_grain",
+                "sowable_grain",
+            ],
+            semantics: [
+                "raw_ingredient",
+                "convertible_food_potential",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 1440),
+            ),
+            ui: (
+                stock_summary_order: Some(2),
+                source_mix_order: Some(6),
+                target: Some((order: 4)),
+                production_support: Some(
+                    (
+                        recipe: "thresh_barley_sheaves",
+                        posture: Some(
+                            (
+                                activity: "grain_preparation",
+                                output_ready_text: "grain ready",
+                                portable_ready_text: "thresh sheaves into grain",
+                                workstation_ready_text: "thresh sheaves into grain",
+                                workstation_inactive_text: Some(
+                                    "thresh sheaves into grain",
+                                ),
+                            ),
+                        ),
+                        progress_label: "threshing",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "barley_porridge",
+            label: "Barley Porridge",
+            compact_label: Some("Porridge"),
+            summary_label: Some("Barley Porridge"),
+            family: "food",
+            semantics: ["fresh_edible"],
+            spoilage: Some(
+                (shelf_life_hours: 720),
+            ),
+            consumption: (meal_value: Some(10)),
+            ui: (
+                stock_summary_order: Some(3),
+                production_support: Some(
+                    (
+                        recipe: "cook_barley_porridge",
+                        required_building: Some("campfire"),
+                        posture: Some(
+                            (
+                                activity: "grain_preparation",
+                                output_ready_text: "porridge ready",
+                                portable_ready_text: "cook grain into porridge",
+                                workstation_ready_text: "cook grain into porridge",
+                                workstation_inactive_text: Some(
+                                    "cook grain into porridge",
+                                ),
+                            ),
+                        ),
+                        progress_label: "porridge",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "dried_fish",
+            label: "Dried Fish",
+            family: "food",
+            semantics: [
+                "preserved_edible",
+                "stable_food_store",
+            ],
+            ui: (
+                stock_summary_order: Some(4),
+            ),
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "dried_meat",
+            label: "Dried Meat",
+            family: "food",
+            semantics: [
+                "preserved_edible",
+                "stable_food_store",
+            ],
+            presentation: (
+                loose_pile_visual: Some("food"),
+            ),
+        ),
+        (
+            id: "sticks",
+            label: "Sticks",
+            family: "material",
+            semantics: ["harvest_material"],
+            ui: (
+                stock_summary_order: Some(0),
+                source_mix_order: Some(4),
+                target: Some(
+                    (
+                        order: 0,
+                        default_amount: 40,
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("material"),
+            ),
+        ),
+        (
+            id: "wood_logs",
+            label: "Wood Logs",
+            family: "material",
+            semantics: ["harvest_material"],
+            ui: (target: Some((order: 2))),
+            presentation: (
+                loose_pile_visual: Some("wood_logs"),
+            ),
+        ),
+        (
+            id: "barley_sheaf",
+            label: "Barley Sheaf",
+            compact_label: Some("Sheaf"),
+            summary_label: Some("Barley Sheaf"),
+            family: "food",
+            concepts: ["threshable_grain"],
+            semantics: [
+                "last_resort_edible",
+                "renewable_food",
+            ],
+            spoilage: Some(
+                (shelf_life_hours: 1440),
+            ),
+            consumption: (
+                meal_value: Some(5),
+                duration_hours: Some(2.5),
+                preference_tier: Some("last_resort"),
+            ),
+            ui: (
+                source_mix_order: Some(7),
+                target: Some(
+                    (
+                        order: 3,
+                        default_amount: 4,
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("material"),
+            ),
+        ),
+        (
+            id: "stone",
+            label: "Stone",
+            family: "material",
+            semantics: ["harvest_material"],
+            ui: (
+                stock_summary_order: Some(1),
+                source_mix_order: Some(5),
+                target: Some(
+                    (
+                        order: 1,
+                        default_amount: 16,
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("stone"),
+            ),
+        ),
+        (
+            id: "wooden_harpoon",
+            label: "Wooden Harpoon",
+            compact_label: Some("Harpoon"),
+            summary_label: Some("Harpoons"),
+            family: "tool",
+            concepts: ["fishing_tool"],
+            ui: (
+                stock_summary_order: Some(5),
+                target: Some(
+                    (
+                        order: 5,
+                        adjustment_step: 1,
+                        default_amount: 2,
+                    ),
+                ),
+                production_support: Some(
+                    (
+                        recipe: "craft_wooden_harpoon",
+                        required_building: Some(
+                            "crafters_hut",
+                        ),
+                        posture: Some(
+                            (
+                                activity: "fishing",
+                                output_ready_text: "fishing boost ready",
+                                portable_ready_text: "handcraft to boost fishing",
+                                workstation_ready_text: "craft to boost fishing",
+                            ),
+                        ),
+                        progress_label: "harpoon",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("tool"),
+            ),
+        ),
+        (
+            id: "primitive_knife",
+            label: "Primitive Knife",
+            compact_label: Some("Knife"),
+            summary_label: Some("Knives"),
+            family: "tool",
+            ui: (
+                target: Some(
+                    (
+                        order: 6,
+                        adjustment_step: 1,
+                    ),
+                ),
+                production_support: Some(
+                    (
+                        recipe: "craft_primitive_knife",
+                        required_building: Some(
+                            "crafters_hut",
+                        ),
+                        posture: Some(
+                            (
+                                activity: "berry_gathering",
+                                output_ready_text: "berry boost ready",
+                                portable_ready_text: "handcraft to boost berry gathering",
+                                workstation_ready_text: "craft to boost berry gathering",
+                            ),
+                        ),
+                        progress_label: "knife",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("tool"),
+            ),
+        ),
+        (
+            id: "wooden_spear",
+            label: "Wooden Spear",
+            compact_label: Some("Spear"),
+            summary_label: Some("Spears"),
+            family: "tool",
+            concepts: ["hunting_tool"],
+            ui: (
+                target: Some(
+                    (
+                        order: 7,
+                        adjustment_step: 1,
+                    ),
+                ),
+                production_support: Some(
+                    (
+                        recipe: "craft_wooden_spear",
+                        required_building: Some(
+                            "crafters_hut",
+                        ),
+                        posture: Some(
+                            (
+                                activity: "hunting",
+                                output_ready_text: "hunting ready",
+                                portable_ready_text: "handcraft to enable hunting",
+                                workstation_ready_text: "craft to enable hunting",
+                                workstation_inactive_text: Some(
+                                    "no huntable prey",
+                                ),
+                            ),
+                        ),
+                        progress_label: "spear",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("tool"),
+            ),
+        ),
+        (
+            id: "stone_axe",
+            label: "Stone Axe",
+            compact_label: Some("Axe"),
+            summary_label: Some("Axes"),
+            family: "tool",
+            ui: (
+                target: Some(
+                    (
+                        order: 8,
+                        adjustment_step: 1,
+                    ),
+                ),
+                production_support: Some(
+                    (
+                        recipe: "craft_stone_axe",
+                        required_building: Some(
+                            "crafters_hut",
+                        ),
+                        posture: Some(
+                            (
+                                activity: "woodcutting",
+                                output_ready_text: "live-tree chopping ready",
+                                portable_ready_text: "handcraft to unlock live-tree chopping",
+                                workstation_ready_text: "craft to unlock live-tree chopping",
+                            ),
+                        ),
+                        progress_label: "axe",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("tool"),
+            ),
+        ),
+        (
+            id: "primitive_spud",
+            label: "Primitive Spud",
+            compact_label: Some("Spud"),
+            summary_label: Some("Spuds"),
+            family: "tool",
+            concepts: ["cultivation_tool"],
+            ui: (
+                target: Some(
+                    (
+                        order: 9,
+                        adjustment_step: 1,
+                    ),
+                ),
+                production_support: Some(
+                    (
+                        recipe: "craft_primitive_spud",
+                        required_building: Some(
+                            "crafters_hut",
+                        ),
+                        progress_label: "spud",
+                    ),
+                ),
+            ),
+            presentation: (
+                loose_pile_visual: Some("tool"),
+            ),
+        ),
+    ],
+)

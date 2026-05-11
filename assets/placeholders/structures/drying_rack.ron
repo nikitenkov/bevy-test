@@ -1,0 +1,360 @@
+(
+    building: (
+        pieces: [
+            (
+                label: "Marker",
+                mesh: Disk,
+                material: "building_marker",
+                pose: (
+                    offset: (0.0, -1.08, 0.0),
+                    scale: (
+                        3.1122,
+                        1.0,
+                        2.9282,
+                    ),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "GroundContact",
+                mesh: Disk,
+                material: "ground_contact",
+                pose: (
+                    offset: (0.0, -1.16, 0.0),
+                    scale: (
+                        2.8728,
+                        1.0,
+                        2.6136,
+                    ),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "Roof",
+                mesh: Cuboid,
+                material: "roof",
+                pose: (
+                    offset: (0.0, 1.28, 0.0),
+                    scale: (2.98, 0.56, 2.86),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "RoofRidge",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (0.0, 1.54, -0.04),
+                    scale: (1.58, 0.08, 0.12),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+        ],
+    ),
+    site: (
+        pieces: [
+            (
+                label: "NorthFooting",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.14, -0.51),
+                    scale: (2.58, 0.10, 0.20),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthFooting",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.14, 0.51),
+                    scale: (2.58, 0.10, 0.20),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "WestFooting",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (-1.32, 0.14, 0.0),
+                    scale: (0.20, 0.10, 0.74),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "EastFooting",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (1.32, 0.14, 0.0),
+                    scale: (0.20, 0.10, 0.74),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "EntryFooting",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (0.0, 0.12, -0.19),
+                    scale: (0.96, 0.06, 0.26),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "InnerJoistLeft",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (-0.42, 0.12, 0.0),
+                    scale: (0.16, 0.06, 0.74),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "InnerJoistRight",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (0.42, 0.12, 0.0),
+                    scale: (0.16, 0.06, 0.74),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "NorthWestStake",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (-1.32, 0.38, -0.51),
+                    scale: (0.08, 0.70, 0.08),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "NorthEastStake",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (1.32, 0.38, -0.51),
+                    scale: (0.08, 0.70, 0.08),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthWestStake",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (-1.32, 0.38, 0.51),
+                    scale: (0.08, 0.70, 0.08),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthEastStake",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (1.32, 0.38, 0.51),
+                    scale: (0.08, 0.70, 0.08),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "NorthLine",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.30, -0.51),
+                    scale: (2.58, 0.04, 0.04),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthLine",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.30, 0.51),
+                    scale: (2.58, 0.04, 0.04),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "DoorPlankStack",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.18, -0.46),
+                    scale: (0.90, 0.18, 0.28),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+        ],
+    ),
+)

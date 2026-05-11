@@ -1,0 +1,77 @@
+(
+    unlocks: [
+        (
+            id: "basic_shelter",
+            label: "Basic Shelter",
+            compact_label: Some("Shelter"),
+            buildings: ["tent"],
+            prerequisites: [],
+        ),
+        (
+            id: "durable_shelter",
+            label: "Durable Shelter",
+            compact_label: Some("Durable Shelter"),
+            buildings: ["hut"],
+            prerequisites: ["basic_shelter"],
+        ),
+        (
+            id: "storage",
+            label: "Storage",
+            compact_label: Some("Storage"),
+            buildings: ["storage_hut"],
+            prerequisites: [],
+        ),
+        (
+            id: "food_preparation",
+            label: "Food Preparation",
+            compact_label: Some("Food Prep"),
+            buildings: ["campfire"],
+            prerequisites: [],
+        ),
+        (
+            id: "food_preservation",
+            label: "Food Preservation",
+            compact_label: Some("Preserve"),
+            buildings: ["drying_rack"],
+            prerequisites: ["food_preparation"],
+        ),
+        (
+            id: "grain_preparation",
+            label: "Grain Preparation",
+            compact_label: Some("Grain Prep"),
+            buildings: [],
+            prerequisites: ["food_preparation"],
+        ),
+        (
+            id: "primitive_crafting",
+            label: "Primitive Crafting",
+            compact_label: Some("Crafting"),
+            buildings: ["crafters_hut"],
+            prerequisites: [],
+        ),
+        (
+            id: "hunting",
+            label: "Hunting",
+            compact_label: Some("Hunting"),
+            buildings: [],
+            prerequisites: ["primitive_crafting"],
+        ),
+        (
+            id: "stone_toolmaking",
+            label: "Stone Toolmaking",
+            compact_label: Some("Toolmaking"),
+            buildings: [],
+            prerequisites: ["primitive_crafting"],
+        ),
+        (
+            id: "cultivation",
+            label: "Cultivation",
+            compact_label: Some("Cultivation"),
+            buildings: [],
+            prerequisites: [
+                "grain_preparation",
+                "stone_toolmaking",
+            ],
+        ),
+    ],
+)

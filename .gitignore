@@ -1,0 +1,8 @@
+/target
+.aider*
+flaky-logs/
+.kilo/
+
+# lnai-generated
+.ai/.lnai-manifest.json
+# end lnai-generated

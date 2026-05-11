@@ -1,0 +1,964 @@
+ScenarioAsset(
+    id: "guided_opening",
+    label: "Guided opening",
+    description: "Starter authored opening with one hut, one campfire foundation, winter-stable ready meals in the starter stash, nearby wild barley patches for emergency harvesting, and no stocked grain, porridge, or spud before grain preparation and cultivation are unlocked.",
+    map_name: "Handcrafted Map",
+    starting_season: Autumn,
+    dimensions: MapDimensionsAsset(
+        width: 126,
+        height: 89,
+        cell_size: 1,
+    ),
+    starter_clearing_area: GridRectAsset(
+        x: 49,
+        y: 37,
+        width: 15,
+        height: 10,
+    ),
+    terrain_features: [
+        TerrainFeatureAsset(
+            name: "Upper River Reach",
+            kind: "water",
+            footprint: GridRectAsset(
+                x: 45,
+                y: 33,
+                width: 4,
+                height: 10,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Middle River Reach",
+            kind: "water",
+            footprint: GridRectAsset(
+                x: 45,
+                y: 41,
+                width: 4,
+                height: 8,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Lower River Bend",
+            kind: "water",
+            footprint: GridRectAsset(
+                x: 48,
+                y: 48,
+                width: 6,
+                height: 6,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northern Forest Mass",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 67,
+                y: 40,
+                width: 10,
+                height: 7,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 4,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Forest Mass",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 66,
+                y: 50,
+                width: 9,
+                height: 5,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 3,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Eastern Stone Ridge",
+            kind: "ridge",
+            footprint: GridRectAsset(
+                x: 77,
+                y: 42,
+                width: 4,
+                height: 9,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northwest Marsh Channel",
+            kind: "marsh",
+            footprint: GridRectAsset(
+                x: 11,
+                y: 12,
+                width: 6,
+                height: 13,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northwest Marsh Pool",
+            kind: "marsh",
+            footprint: GridRectAsset(
+                x: 17,
+                y: 21,
+                width: 8,
+                height: 6,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northwest Forest Stand",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 24,
+                y: 11,
+                width: 9,
+                height: 8,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 4,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northern Highland Lake",
+            kind: "lake",
+            footprint: GridRectAsset(
+                x: 90,
+                y: 11,
+                width: 10,
+                height: 9,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northeast Forest Stand",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 99,
+                y: 23,
+                width: 9,
+                height: 9,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 4,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northern Stone Shelf",
+            kind: "shelf",
+            footprint: GridRectAsset(
+                x: 109,
+                y: 10,
+                width: 6,
+                height: 9,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southwest Pond",
+            kind: "pond",
+            footprint: GridRectAsset(
+                x: 20,
+                y: 66,
+                width: 8,
+                height: 7,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southwest Coppice",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 8,
+                y: 57,
+                width: 8,
+                height: 8,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 4,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Basin Lake",
+            kind: "lake",
+            footprint: GridRectAsset(
+                x: 87,
+                y: 68,
+                width: 11,
+                height: 8,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Basin Forest",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 72,
+                y: 62,
+                width: 10,
+                height: 9,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 4,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Stone Shelf",
+            kind: "shelf",
+            footprint: GridRectAsset(
+                x: 101,
+                y: 61,
+                width: 6,
+                height: 9,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "North Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 0,
+                width: 126,
+                height: 1,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "South Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 88,
+                width: 126,
+                height: 1,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "West Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 0,
+                width: 1,
+                height: 89,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "East Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 125,
+                y: 0,
+                width: 1,
+                height: 89,
+            ),
+        ),
+    ],
+    spawn_regions: [
+        SpawnRegionAsset(
+            name: "Player Start Region",
+            kind: "settlement_start",
+            area: GridRectAsset(
+                x: 51,
+                y: 39,
+                width: 8,
+                height: 6,
+            ),
+            slot: Some(0),
+        ),
+        SpawnRegionAsset(
+            name: "Northern Outpost Region",
+            kind: "settlement_start",
+            area: GridRectAsset(
+                x: 74,
+                y: 33,
+                width: 5,
+                height: 5,
+            ),
+            slot: Some(1),
+        ),
+        SpawnRegionAsset(
+            name: "Forest Edge Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 61,
+                y: 41,
+                width: 5,
+                height: 5,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "River Meadow Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 53,
+                y: 50,
+                width: 7,
+                height: 4,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "Northwest Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 26,
+                y: 21,
+                width: 9,
+                height: 8,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "Northeast Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 84,
+                y: 23,
+                width: 11,
+                height: 9,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "Southwest Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 11,
+                y: 68,
+                width: 8,
+                height: 7,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "Southern Basin Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 76,
+                y: 74,
+                width: 12,
+                height: 6,
+            ),
+            slot: None,
+        ),
+    ],
+    resource_nodes: [
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 58,
+                y: 41,
+            ),
+            initial_amount_override: Some(40),
+        ),
+        ResourceNodeAsset(
+            node_id: "fallen_timber",
+            position: GridPositionAsset(
+                x: 59,
+                y: 44,
+            ),
+            initial_amount_override: Some(28),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 50,
+                y: 46,
+            ),
+            initial_amount_override: Some(6),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 49,
+                y: 46,
+            ),
+            initial_amount_override: Some(6),
+        ),
+        ResourceNodeAsset(
+            node_id: "apple_tree",
+            position: GridPositionAsset(
+                x: 52,
+                y: 47,
+            ),
+            initial_amount_override: None,
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 48,
+                y: 43,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 66,
+                y: 48,
+            ),
+            initial_amount_override: Some(56),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 56,
+                y: 52,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 57,
+                y: 52,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 65,
+                y: 50,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 64,
+                y: 50,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 53,
+                y: 53,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 76,
+                y: 47,
+            ),
+            initial_amount_override: Some(60),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 81,
+                y: 48,
+            ),
+            initial_amount_override: Some(80),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 16,
+                y: 18,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 19,
+                y: 27,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 20,
+                y: 27,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 34,
+                y: 24,
+            ),
+            initial_amount_override: Some(52),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 99,
+                y: 15,
+            ),
+            initial_amount_override: Some(12),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 96,
+                y: 28,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 95,
+                y: 28,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 95,
+                y: 21,
+            ),
+            initial_amount_override: Some(48),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 108,
+                y: 18,
+            ),
+            initial_amount_override: Some(92),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 27,
+                y: 69,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 17,
+                y: 72,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 18,
+                y: 72,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 29,
+                y: 65,
+            ),
+            initial_amount_override: Some(52),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 97,
+                y: 72,
+            ),
+            initial_amount_override: Some(12),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 80,
+                y: 76,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 81,
+                y: 76,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 77,
+                y: 74,
+            ),
+            initial_amount_override: Some(56),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 100,
+                y: 68,
+            ),
+            initial_amount_override: Some(96),
+        ),
+    ],
+    wildlife_spawns: [
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 63,
+                y: 42,
+            ),
+            habitat: GridRectAsset(
+                x: 61,
+                y: 41,
+                width: 5,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 48,
+                y: 44,
+                width: 1,
+                height: 3,
+            ),
+            speed: 3.1,
+            roam_start_index: 0,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 65,
+                y: 44,
+            ),
+            habitat: GridRectAsset(
+                x: 61,
+                y: 41,
+                width: 5,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 48,
+                y: 44,
+                width: 1,
+                height: 3,
+            ),
+            speed: 3.1,
+            roam_start_index: 2,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 54,
+                y: 51,
+            ),
+            habitat: GridRectAsset(
+                x: 53,
+                y: 50,
+                width: 7,
+                height: 4,
+            ),
+            water_access: GridRectAsset(
+                x: 48,
+                y: 48,
+                width: 3,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 1,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 57,
+                y: 52,
+            ),
+            habitat: GridRectAsset(
+                x: 53,
+                y: 50,
+                width: 7,
+                height: 4,
+            ),
+            water_access: GridRectAsset(
+                x: 48,
+                y: 48,
+                width: 3,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 3,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 28,
+                y: 23,
+            ),
+            habitat: GridRectAsset(
+                x: 26,
+                y: 21,
+                width: 9,
+                height: 8,
+            ),
+            water_access: GridRectAsset(
+                x: 16,
+                y: 20,
+                width: 4,
+                height: 4,
+            ),
+            speed: 3.1,
+            roam_start_index: 0,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 32,
+                y: 26,
+            ),
+            habitat: GridRectAsset(
+                x: 26,
+                y: 21,
+                width: 9,
+                height: 8,
+            ),
+            water_access: GridRectAsset(
+                x: 16,
+                y: 20,
+                width: 4,
+                height: 4,
+            ),
+            speed: 3.1,
+            roam_start_index: 1,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 87,
+                y: 26,
+            ),
+            habitat: GridRectAsset(
+                x: 84,
+                y: 23,
+                width: 11,
+                height: 9,
+            ),
+            water_access: GridRectAsset(
+                x: 90,
+                y: 16,
+                width: 6,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 2,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 92,
+                y: 29,
+            ),
+            habitat: GridRectAsset(
+                x: 84,
+                y: 23,
+                width: 11,
+                height: 9,
+            ),
+            water_access: GridRectAsset(
+                x: 90,
+                y: 16,
+                width: 6,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 3,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 13,
+                y: 70,
+            ),
+            habitat: GridRectAsset(
+                x: 11,
+                y: 68,
+                width: 8,
+                height: 7,
+            ),
+            water_access: GridRectAsset(
+                x: 20,
+                y: 67,
+                width: 4,
+                height: 4,
+            ),
+            speed: 3.1,
+            roam_start_index: 0,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 17,
+                y: 73,
+            ),
+            habitat: GridRectAsset(
+                x: 11,
+                y: 68,
+                width: 8,
+                height: 7,
+            ),
+            water_access: GridRectAsset(
+                x: 20,
+                y: 67,
+                width: 4,
+                height: 4,
+            ),
+            speed: 3.1,
+            roam_start_index: 1,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 79,
+                y: 76,
+            ),
+            habitat: GridRectAsset(
+                x: 76,
+                y: 74,
+                width: 12,
+                height: 6,
+            ),
+            water_access: GridRectAsset(
+                x: 87,
+                y: 70,
+                width: 4,
+                height: 4,
+            ),
+            speed: 2.3,
+            roam_start_index: 2,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 84,
+                y: 78,
+            ),
+            habitat: GridRectAsset(
+                x: 76,
+                y: 74,
+                width: 12,
+                height: 6,
+            ),
+            water_access: GridRectAsset(
+                x: 87,
+                y: 70,
+                width: 4,
+                height: 4,
+            ),
+            speed: 2.3,
+            roam_start_index: 3,
+        ),
+    ],
+    settlements: [
+        ScenarioSettlementAsset(
+            id: 1,
+            settlement_name: "Player Settlement",
+            control: PlayerControlled,
+            position: GridPositionAsset(
+                x: 54,
+                y: 42,
+            ),
+            spawn_slot: 0,
+            starter_template_id: Some("seeded_camp_v1"),
+            households: [],
+            buildings: [],
+            sites: [],
+            storage_anchors: [],
+            resource_targets: [],
+            unlocks: [],
+            needs: None,
+            labor_priorities: [],
+            workstation_buffer_seeds: [],
+            progression_stages: [],
+        ),
+        ScenarioSettlementAsset(
+            id: 2,
+            settlement_name: "Northern Outpost",
+            control: AiControlled,
+            position: GridPositionAsset(
+                x: 76,
+                y: 35,
+            ),
+            spawn_slot: 1,
+            households: [
+                HouseholdAsset(
+                    citizens: [
+                        CitizenAsset(
+                            name: "Edda",
+                            position: GridPositionAsset(
+                                x: 75,
+                                y: 35,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Finn",
+                            position: GridPositionAsset(
+                                x: 76,
+                                y: 36,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                    ],
+                    residence_building_id: None,
+                    birth_couple: Some(
+                        HouseholdCoupleAsset(
+                            first_parent: "Edda",
+                            second_parent: "Finn",
+                        ),
+                    ),
+                ),
+            ],
+            buildings: [],
+            sites: [],
+            storage_anchors: [
+                ScenarioStorageAnchorAsset(
+                    position: GridPositionAsset(
+                        x: 77,
+                        y: 35,
+                    ),
+                    access: "Public",
+                    contents: [
+                        ResourceAmountAsset(
+                            resource: "dried_fish",
+                            amount: 24,
+                        ),
+                    ],
+                    starter_stash: false,
+                ),
+            ],
+            resource_targets: [],
+            unlocks: [],
+            needs: None,
+            labor_priorities: [],
+            workstation_buffer_seeds: [],
+            progression_stages: [],
+        ),
+    ],
+)

@@ -1,0 +1,166 @@
+(
+    roles: [
+        (
+            id: "public_storage",
+            label: "public storage",
+            steady_state_access: Public,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(Public),
+                ),
+                (
+                    current: Some(Public),
+                    requested: None,
+                ),
+                (
+                    current: Some(Public),
+                    requested: Some(Public),
+                ),
+            ],
+        ),
+        (
+            id: "construction_buffer",
+            label: "construction buffer",
+            steady_state_access: CommittedDestination,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: None,
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "workstation_input_buffer",
+            label: "workstation stock",
+            steady_state_access: CommittedDestination,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: None,
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "workstation_workbench",
+            label: "workstation workbench",
+            steady_state_access: CommittedDestination,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: None,
+                ),
+                (
+                    current: Some(
+                        CommittedDestination,
+                    ),
+                    requested: Some(
+                        CommittedDestination,
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "workstation_output_buffer",
+            label: "workstation output buffer",
+            steady_state_access: Restricted,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(Restricted),
+                ),
+                (
+                    current: Some(Restricted),
+                    requested: None,
+                ),
+                (
+                    current: Some(Restricted),
+                    requested: Some(Restricted),
+                ),
+            ],
+        ),
+        (
+            id: "worker_carry",
+            label: "worker carry inventory",
+            steady_state_access: InTransit,
+            transitions: [
+                (
+                    current: None,
+                    requested: None,
+                ),
+                (
+                    current: None,
+                    requested: Some(InTransit),
+                ),
+                (
+                    current: Some(InTransit),
+                    requested: None,
+                ),
+                (
+                    current: Some(InTransit),
+                    requested: Some(InTransit),
+                ),
+            ],
+        ),
+    ],
+)

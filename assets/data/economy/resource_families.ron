@@ -1,0 +1,27 @@
+(
+    families: [
+        (
+            id: "food",
+            label: "Food",
+            allowed_groups: [
+                "direct_consumability",
+                "consumption_preference",
+                "food_source_role",
+                "recipe_input_role",
+                "storage_stability",
+                "convertible_food_potential",
+            ],
+            allows_perishable_resources: true,
+        ),
+        (
+            id: "material",
+            label: "Material",
+            allowed_groups: ["material_source"],
+        ),
+        (
+            id: "tool",
+            label: "Tool",
+            allowed_groups: [],
+        ),
+    ],
+)

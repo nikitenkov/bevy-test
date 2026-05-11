@@ -1,0 +1,8 @@
+ProceduralStartPolicyAsset(
+    id: "seeded_camp_v1",
+    label: "Seeded camp opening (v1)",
+    description: "Shared seeded-camp opening policy backed by the seeded camp starter template with four adults, one hut, one starter stash with preserved emergency food but no grain stages, no spud, and no cultivation unlock, and one planned campfire.",
+    opening: StarterTemplateCompatibility(
+        starter_template_id: "seeded_camp_v1",
+    ),
+)

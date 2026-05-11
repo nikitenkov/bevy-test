@@ -1,0 +1,971 @@
+ScenarioAsset(
+    id: "sandbox",
+    label: "Sandbox",
+    description: "Expanded authored sandbox with a larger population, cultivation unlocked, queued second-wave pressure, ready cooked fish plus winter-stable dried reserves in the starter stash, nearby wild barley patches, and no stocked sheaf, grain, porridge, or spud.",
+    map_name: "Sandbox Handcrafted Map",
+    starting_season: Autumn,
+    dimensions: MapDimensionsAsset(
+        width: 42,
+        height: 30,
+        cell_size: 1,
+    ),
+    starter_clearing_area: GridRectAsset(
+        x: 8,
+        y: 8,
+        width: 19,
+        height: 12,
+    ),
+    terrain_features: [
+        TerrainFeatureAsset(
+            name: "Western River",
+            kind: "water",
+            footprint: GridRectAsset(
+                x: 2,
+                y: 5,
+                width: 3,
+                height: 20,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northern Forest",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 24,
+                y: 4,
+                width: 12,
+                height: 7,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 3,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Forest",
+            kind: "dense_forest",
+            footprint: GridRectAsset(
+                x: 30,
+                y: 20,
+                width: 10,
+                height: 8,
+            ),
+            resource_stand: Some(
+                (
+                    node_id: "timber_tree",
+                    layout: "forest_cluster_grid_3x3",
+                    initial_amount_per_node: 2,
+                ),
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Eastern Stone Ridge",
+            kind: "ridge",
+            footprint: GridRectAsset(
+                x: 33,
+                y: 12,
+                width: 7,
+                height: 7,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "High Pass",
+            kind: "pass",
+            footprint: GridRectAsset(
+                x: 27,
+                y: 13,
+                width: 6,
+                height: 5,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Southern Pond",
+            kind: "pond",
+            footprint: GridRectAsset(
+                x: 7,
+                y: 23,
+                width: 5,
+                height: 4,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "Northern Boundary Bluff",
+            kind: "boundary_bluff",
+            footprint: GridRectAsset(
+                x: 40,
+                y: 1,
+                width: 1,
+                height: 28,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "North Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 0,
+                width: 42,
+                height: 1,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "South Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 29,
+                width: 42,
+                height: 1,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "West Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 0,
+                y: 0,
+                width: 1,
+                height: 30,
+            ),
+        ),
+        TerrainFeatureAsset(
+            name: "East Boundary",
+            kind: "boundary",
+            footprint: GridRectAsset(
+                x: 41,
+                y: 0,
+                width: 1,
+                height: 30,
+            ),
+        ),
+    ],
+    spawn_regions: [
+        SpawnRegionAsset(
+            name: "Player Start Region",
+            kind: "settlement_start",
+            area: GridRectAsset(
+                x: 11,
+                y: 10,
+                width: 14,
+                height: 9,
+            ),
+            slot: Some(0),
+        ),
+        SpawnRegionAsset(
+            name: "High Ridge Outpost Region",
+            kind: "settlement_start",
+            area: GridRectAsset(
+                x: 31,
+                y: 21,
+                width: 6,
+                height: 6,
+            ),
+            slot: Some(1),
+        ),
+        SpawnRegionAsset(
+            name: "Forest Edge Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 26,
+                y: 6,
+                width: 10,
+                height: 6,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "River Bend Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 5,
+                y: 22,
+                width: 7,
+                height: 5,
+            ),
+            slot: None,
+        ),
+        SpawnRegionAsset(
+            name: "South Clearing Wildlife Habitat",
+            kind: "wildlife_habitat",
+            area: GridRectAsset(
+                x: 23,
+                y: 22,
+                width: 6,
+                height: 5,
+            ),
+            slot: None,
+        ),
+    ],
+    resource_nodes: [
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 23,
+                y: 11,
+            ),
+            initial_amount_override: Some(40),
+        ),
+        ResourceNodeAsset(
+            node_id: "fallen_timber",
+            position: GridPositionAsset(
+                x: 27,
+                y: 12,
+            ),
+            initial_amount_override: Some(48),
+        ),
+        ResourceNodeAsset(
+            node_id: "fallen_timber",
+            position: GridPositionAsset(
+                x: 28,
+                y: 19,
+            ),
+            initial_amount_override: Some(40),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 13,
+                y: 22,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 14,
+                y: 22,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "berry_bush",
+            position: GridPositionAsset(
+                x: 8,
+                y: 19,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "wild_barley_patch",
+            position: GridPositionAsset(
+                x: 9,
+                y: 19,
+            ),
+            initial_amount_override: Some(8),
+        ),
+        ResourceNodeAsset(
+            node_id: "apple_tree",
+            position: GridPositionAsset(
+                x: 30,
+                y: 16,
+            ),
+            initial_amount_override: None,
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 4,
+                y: 10,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 4,
+                y: 21,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "fishing_spot",
+            position: GridPositionAsset(
+                x: 11,
+                y: 24,
+            ),
+            initial_amount_override: Some(10),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 29,
+                y: 14,
+            ),
+            initial_amount_override: Some(64),
+        ),
+        ResourceNodeAsset(
+            node_id: "stick_scrub",
+            position: GridPositionAsset(
+                x: 24,
+                y: 23,
+            ),
+            initial_amount_override: Some(44),
+        ),
+        ResourceNodeAsset(
+            node_id: "fallen_timber",
+            position: GridPositionAsset(
+                x: 21,
+                y: 24,
+            ),
+            initial_amount_override: Some(32),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 32,
+                y: 18,
+            ),
+            initial_amount_override: Some(72),
+        ),
+        ResourceNodeAsset(
+            node_id: "stone_outcrop_harvest",
+            position: GridPositionAsset(
+                x: 36,
+                y: 19,
+            ),
+            initial_amount_override: Some(88),
+        ),
+    ],
+    wildlife_spawns: [
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 28,
+                y: 11,
+            ),
+            habitat: GridRectAsset(
+                x: 26,
+                y: 6,
+                width: 10,
+                height: 6,
+            ),
+            water_access: GridRectAsset(
+                x: 2,
+                y: 8,
+                width: 3,
+                height: 4,
+            ),
+            speed: 2.0,
+            roam_start_index: 0,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 31,
+                y: 11,
+            ),
+            habitat: GridRectAsset(
+                x: 26,
+                y: 6,
+                width: 10,
+                height: 6,
+            ),
+            water_access: GridRectAsset(
+                x: 2,
+                y: 8,
+                width: 3,
+                height: 4,
+            ),
+            speed: 2.0,
+            roam_start_index: 2,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 6,
+                y: 23,
+            ),
+            habitat: GridRectAsset(
+                x: 5,
+                y: 22,
+                width: 7,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 7,
+                y: 23,
+                width: 5,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 1,
+        ),
+        WildlifeSpawnAsset(
+            species: "wild_pig",
+            position: GridPositionAsset(
+                x: 6,
+                y: 25,
+            ),
+            habitat: GridRectAsset(
+                x: 5,
+                y: 22,
+                width: 7,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 7,
+                y: 23,
+                width: 5,
+                height: 3,
+            ),
+            speed: 2.3,
+            roam_start_index: 3,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 25,
+                y: 23,
+            ),
+            habitat: GridRectAsset(
+                x: 23,
+                y: 22,
+                width: 6,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 7,
+                y: 23,
+                width: 5,
+                height: 3,
+            ),
+            speed: 2.0,
+            roam_start_index: 1,
+        ),
+        WildlifeSpawnAsset(
+            species: "deer",
+            position: GridPositionAsset(
+                x: 27,
+                y: 25,
+            ),
+            habitat: GridRectAsset(
+                x: 23,
+                y: 22,
+                width: 6,
+                height: 5,
+            ),
+            water_access: GridRectAsset(
+                x: 7,
+                y: 23,
+                width: 5,
+                height: 3,
+            ),
+            speed: 2.0,
+            roam_start_index: 4,
+        ),
+    ],
+    settlements: [
+        ScenarioSettlementAsset(
+            id: 1,
+            settlement_name: "Player Settlement",
+            control: PlayerControlled,
+            position: GridPositionAsset(
+                x: 16,
+                y: 14,
+            ),
+            spawn_slot: 0,
+            households: [
+                HouseholdAsset(
+                    citizens: [
+                        CitizenAsset(
+                            name: "Aster",
+                            position: GridPositionAsset(
+                                x: 14,
+                                y: 13,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Bram",
+                            position: GridPositionAsset(
+                                x: 15,
+                                y: 12,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Cora",
+                            position: GridPositionAsset(
+                                x: 16,
+                                y: 13,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Dane",
+                            position: GridPositionAsset(
+                                x: 17,
+                                y: 14,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                    ],
+                    residence_building_id: Some(
+                        "Founders North Hut",
+                    ),
+                    birth_couple: Some(
+                        HouseholdCoupleAsset(
+                            first_parent: "Aster",
+                            second_parent: "Bram",
+                        ),
+                    ),
+                ),
+                HouseholdAsset(
+                    citizens: [
+                        CitizenAsset(
+                            name: "Elio",
+                            position: GridPositionAsset(
+                                x: 15,
+                                y: 16,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Fara",
+                            position: GridPositionAsset(
+                                x: 18,
+                                y: 15,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Glyn",
+                            position: GridPositionAsset(
+                                x: 13,
+                                y: 15,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Hessa",
+                            position: GridPositionAsset(
+                                x: 17,
+                                y: 12,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                    ],
+                    residence_building_id: Some(
+                        "Founders South Hut",
+                    ),
+                    birth_couple: Some(
+                        HouseholdCoupleAsset(
+                            first_parent: "Elio",
+                            second_parent: "Fara",
+                        ),
+                    ),
+                ),
+            ],
+            buildings: [
+                PlacedBuildingAsset(
+                    id: "Founders North Hut",
+                    kind: "hut",
+                    position: GridPositionAsset(
+                        x: 12,
+                        y: 12,
+                    ),
+                ),
+                PlacedBuildingAsset(
+                    id: "Founders South Hut",
+                    kind: "hut",
+                    position: GridPositionAsset(
+                        x: 14,
+                        y: 17,
+                    ),
+                ),
+                PlacedBuildingAsset(
+                    id: "Shared Storehouse",
+                    kind: "storage_hut",
+                    position: GridPositionAsset(
+                        x: 19,
+                        y: 13,
+                    ),
+                ),
+                PlacedBuildingAsset(
+                    id: "Central Campfire",
+                    kind: "campfire",
+                    position: GridPositionAsset(
+                        x: 17,
+                        y: 14,
+                    ),
+                ),
+                PlacedBuildingAsset(
+                    id: "Drying Rack",
+                    kind: "drying_rack",
+                    position: GridPositionAsset(
+                        x: 18,
+                        y: 16,
+                    ),
+                ),
+                PlacedBuildingAsset(
+                    id: "Crafter\'s Hut",
+                    kind: "crafters_hut",
+                    position: GridPositionAsset(
+                        x: 22,
+                        y: 15,
+                    ),
+                ),
+            ],
+            sites: [
+                ConstructionSiteAsset(
+                    target: "hut",
+                    position: GridPositionAsset(
+                        x: 24,
+                        y: 11,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "storage_hut",
+                    position: GridPositionAsset(
+                        x: 19,
+                        y: 17,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "campfire",
+                    position: GridPositionAsset(
+                        x: 13,
+                        y: 20,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "crafters_hut",
+                    position: GridPositionAsset(
+                        x: 27,
+                        y: 16,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "hut",
+                    position: GridPositionAsset(
+                        x: 23,
+                        y: 20,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "campfire",
+                    position: GridPositionAsset(
+                        x: 28,
+                        y: 22,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "storage_hut",
+                    position: GridPositionAsset(
+                        x: 26,
+                        y: 12,
+                    ),
+                    state: "Planned",
+                ),
+                ConstructionSiteAsset(
+                    target: "crafters_hut",
+                    position: GridPositionAsset(
+                        x: 20,
+                        y: 22,
+                    ),
+                    state: "Planned",
+                ),
+            ],
+            storage_anchors: [
+                ScenarioStorageAnchorAsset(
+                    position: GridPositionAsset(
+                        x: 16,
+                        y: 15,
+                    ),
+                    access: "Public",
+                    contents: [
+                        ResourceAmountAsset(
+                            resource: "cooked_fish",
+                            amount: 10,
+                        ),
+                        ResourceAmountAsset(
+                            resource: "dried_fish",
+                            amount: 18,
+                        ),
+                        ResourceAmountAsset(
+                            resource: "sticks",
+                            amount: 18,
+                        ),
+                        ResourceAmountAsset(
+                            resource: "wooden_spear",
+                            amount: 2,
+                        ),
+                    ],
+                    starter_stash: true,
+                ),
+            ],
+            resource_targets: [
+                ResourceAmountAsset(
+                    resource: "sticks",
+                    amount: 144,
+                ),
+                ResourceAmountAsset(
+                    resource: "stone",
+                    amount: 80,
+                ),
+                ResourceAmountAsset(
+                    resource: "wooden_harpoon",
+                    amount: 2,
+                ),
+                ResourceAmountAsset(
+                    resource: "primitive_knife",
+                    amount: 2,
+                ),
+                ResourceAmountAsset(
+                    resource: "wooden_spear",
+                    amount: 2,
+                ),
+            ],
+            unlocks: [
+                "basic_shelter",
+                "durable_shelter",
+                "storage",
+                "food_preparation",
+                "food_preservation",
+                "grain_preparation",
+                "primitive_crafting",
+                "stone_toolmaking",
+                "cultivation",
+                "hunting",
+            ],
+            needs: Some(
+                [
+                    NeedStateAsset(
+                        need: "hunger",
+                        current: 0.0,
+                        max: 360.0,
+                        critical_threshold: 150.0,
+                    ),
+                    NeedStateAsset(
+                        need: "thirst",
+                        current: 0.0,
+                        max: 100.0,
+                        critical_threshold: 80.0,
+                    ),
+                    NeedStateAsset(
+                        need: "rest",
+                        current: 0.0,
+                        max: 220.0,
+                        critical_threshold: 100.0,
+                    ),
+                ],
+            ),
+            labor_priorities: [
+                LaborPriorityAsset(
+                    category: "gathering",
+                    priority: 2,
+                ),
+                LaborPriorityAsset(
+                    category: "hauling",
+                    priority: 2,
+                ),
+                LaborPriorityAsset(
+                    category: "processing",
+                    priority: 2,
+                ),
+            ],
+            workstation_buffer_seeds: [
+                WorkstationBufferSeedAsset(
+                    building_id: "Crafter\'s Hut",
+                    inputs: [
+                        ResourceAmountAsset(
+                            resource: "sticks",
+                            amount: 3,
+                        ),
+                        ResourceAmountAsset(
+                            resource: "stone",
+                            amount: 1,
+                        ),
+                    ],
+                ),
+            ],
+            progression_stages: [
+                ScenarioProgressionStageAsset(
+                    id: "second_wave",
+                    policy: Once,
+                    conditions: [
+                        (
+                            id: "no_construction_sites",
+                            payload: (
+                                scope: Settlement,
+                            ),
+                        ),
+                    ],
+                    actions: [
+                        (
+                            id: "queue_sites",
+                            payload: (
+                                sites: [
+                                    (
+                                        target: "storage_hut",
+                                        position: (
+                                            x: 30,
+                                            y: 14,
+                                        ),
+                                        state: Planned,
+                                    ),
+                                    (
+                                        target: "hut",
+                                        position: (
+                                            x: 26,
+                                            y: 24,
+                                        ),
+                                        state: Planned,
+                                    ),
+                                    (
+                                        target: "crafters_hut",
+                                        position: (
+                                            x: 15,
+                                            y: 20,
+                                        ),
+                                        state: Planned,
+                                    ),
+                                    (
+                                        target: "campfire",
+                                        position: (
+                                            x: 31,
+                                            y: 19,
+                                        ),
+                                        state: Planned,
+                                    ),
+                                ],
+                            ),
+                        ),
+                        (
+                            id: "raise_resource_target_minimums",
+                            payload: (
+                                targets: [
+                                    (
+                                        resource: "sticks",
+                                        amount: 176,
+                                    ),
+                                    (
+                                        resource: "stone",
+                                        amount: 96,
+                                    ),
+                                    (
+                                        resource: "wooden_harpoon",
+                                        amount: 4,
+                                    ),
+                                    (
+                                        resource: "primitive_knife",
+                                        amount: 4,
+                                    ),
+                                    (
+                                        resource: "wooden_spear",
+                                        amount: 4,
+                                    ),
+                                ],
+                            ),
+                        ),
+                    ],
+                ),
+            ],
+        ),
+        ScenarioSettlementAsset(
+            id: 2,
+            settlement_name: "High Ridge Outpost",
+            control: AiControlled,
+            position: GridPositionAsset(
+                x: 34,
+                y: 23,
+            ),
+            spawn_slot: 1,
+            households: [
+                HouseholdAsset(
+                    citizens: [
+                        CitizenAsset(
+                            name: "Edda",
+                            position: GridPositionAsset(
+                                x: 33,
+                                y: 23,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Finn",
+                            position: GridPositionAsset(
+                                x: 34,
+                                y: 24,
+                            ),
+                            life_stage: Adult,
+                            sex: Male,
+                            parents: [],
+                        ),
+                        CitizenAsset(
+                            name: "Gita",
+                            position: GridPositionAsset(
+                                x: 35,
+                                y: 23,
+                            ),
+                            life_stage: Adult,
+                            sex: Female,
+                            parents: [],
+                        ),
+                    ],
+                    residence_building_id: None,
+                    birth_couple: Some(
+                        HouseholdCoupleAsset(
+                            first_parent: "Edda",
+                            second_parent: "Finn",
+                        ),
+                    ),
+                ),
+            ],
+            buildings: [],
+            sites: [],
+            storage_anchors: [
+                ScenarioStorageAnchorAsset(
+                    position: GridPositionAsset(
+                        x: 35,
+                        y: 23,
+                    ),
+                    access: "Public",
+                    contents: [
+                        ResourceAmountAsset(
+                            resource: "dried_meat",
+                            amount: 24,
+                        ),
+                        ResourceAmountAsset(
+                            resource: "sticks",
+                            amount: 12,
+                        ),
+                    ],
+                    starter_stash: false,
+                ),
+            ],
+            resource_targets: [],
+            unlocks: [],
+            needs: None,
+            labor_priorities: [],
+            workstation_buffer_seeds: [],
+            progression_stages: [],
+        ),
+    ],
+)

@@ -1,0 +1,257 @@
+(
+    buildings: [
+        (
+            id: "tent",
+            label: "Tent",
+            compact_label: "Tent",
+            footprint: (x: 2, y: 2),
+            visual_scale: (x: 2.08, y: 1.56, z: 1.92),
+            max_health: 60,
+            construction: (
+                required_work: 45,
+                active_builder_limit: 2,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("basic_shelter"),
+            semantics: (
+                placeholder_family: Some("tent"),
+            ),
+            capabilities: [
+                (id: "enterable"),
+                (
+                    id: "shelter",
+                    payload: (
+                        occupant_capacity: 3,
+                        household_capacity: 1,
+                    ),
+                ),
+                (
+                    id: "public_storage",
+                    payload: (capacity: 8),
+                ),
+                (
+                    id: "rest_quality",
+                    payload: (multiplier: 0.9),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "sticks",
+                    amount: 12,
+                ),
+            ],
+        ),
+        (
+            id: "hut",
+            label: "Hut",
+            compact_label: "Hut",
+            footprint: (x: 2, y: 2),
+            visual_scale: (x: 2.40, y: 1.96, z: 2.16),
+            max_health: 80,
+            construction: (
+                required_work: 60,
+                active_builder_limit: 2,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("durable_shelter"),
+            semantics: (
+                landmark_roles: [
+                    "opening_shelter_landmark",
+                ],
+                placeholder_family: Some("hut"),
+            ),
+            capabilities: [
+                (id: "enterable"),
+                (
+                    id: "shelter",
+                    payload: (
+                        occupant_capacity: 4,
+                        household_capacity: 1,
+                    ),
+                ),
+                (
+                    id: "public_storage",
+                    payload: (capacity: 16),
+                ),
+                (
+                    id: "rest_quality",
+                    payload: (multiplier: 1.1),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "wood_logs",
+                    amount: 10,
+                ),
+            ],
+        ),
+        (
+            id: "storage_hut",
+            label: "Storage Hut",
+            compact_label: "Storage Hut",
+            footprint: (x: 2, y: 2),
+            visual_scale: (x: 2.60, y: 2.14, z: 2.34),
+            max_health: 120,
+            construction: (
+                required_work: 70,
+                active_builder_limit: 2,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("storage"),
+            semantics: (
+                placeholder_family: Some("storage_hut"),
+            ),
+            capabilities: [
+                (
+                    id: "public_storage",
+                    payload: (capacity: 80),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "sticks",
+                    amount: 24,
+                ),
+            ],
+        ),
+        (
+            id: "campfire",
+            label: "Campfire",
+            compact_label: "Campfire",
+            footprint: (x: 1, y: 1),
+            visual_scale: (x: 1.54, y: 0.28, z: 1.54),
+            max_health: 60,
+            construction: (
+                required_work: 35,
+                active_builder_limit: 1,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("food_preparation"),
+            semantics: (
+                landmark_roles: [
+                    "opening_workstation_landmark",
+                ],
+                placeholder_family: Some("campfire"),
+            ),
+            capabilities: [
+                (
+                    id: "workstation",
+                    payload: (
+                        worker_slots: 1,
+                        input_buffer_capacity: 6,
+                        output_buffer_capacity: 4,
+                        allowed_routes: [
+                            "cooking",
+                            "grain_cooking",
+                        ],
+                    ),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "sticks",
+                    amount: 12,
+                ),
+                (
+                    resource: "stone",
+                    amount: 8,
+                ),
+            ],
+        ),
+        (
+            id: "drying_rack",
+            label: "Drying Rack",
+            compact_label: "Dry Rack",
+            footprint: (x: 2, y: 1),
+            visual_scale: (x: 2.66, y: 2.36, z: 2.42),
+            max_health: 70,
+            construction: (
+                required_work: 28,
+                active_builder_limit: 1,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("food_preservation"),
+            semantics: (
+                placeholder_family: Some("drying_rack"),
+            ),
+            capabilities: [
+                (
+                    id: "workstation",
+                    payload: (
+                        worker_slots: 1,
+                        workbench_slots: 6,
+                        input_buffer_capacity: 6,
+                        output_buffer_capacity: 4,
+                        allowed_routes: [
+                            "food_preservation",
+                        ],
+                        station_stock_targets: [
+                            (
+                                resource: "raw_fish",
+                                amount: 3,
+                            ),
+                            (
+                                resource: "raw_meat",
+                                amount: 3,
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "sticks",
+                    amount: 10,
+                ),
+            ],
+        ),
+        (
+            id: "crafters_hut",
+            label: "Crafter's Hut",
+            compact_label: "Craft Hut",
+            footprint: (x: 2, y: 2),
+            visual_scale: (x: 2.56, y: 2.08, z: 2.30),
+            max_health: 140,
+            construction: (
+                required_work: 85,
+                active_builder_limit: 2,
+                work_fixed_steps_per_unit: 2,
+            ),
+            unlock: Some("primitive_crafting"),
+            semantics: (
+                placeholder_family: Some("crafters_hut"),
+            ),
+            capabilities: [
+                (id: "enterable"),
+                (
+                    id: "workstation",
+                    payload: (
+                        worker_slots: 1,
+                        workbench_slots: 1,
+                        input_buffer_capacity: 8,
+                        output_buffer_capacity: 4,
+                        allowed_routes: [
+                            "primitive_crafting",
+                        ],
+                        station_stock_targets: [
+                            (
+                                resource: "sticks",
+                                amount: 3,
+                            ),
+                            (
+                                resource: "stone",
+                                amount: 1,
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+            material_costs: [
+                (
+                    resource: "sticks",
+                    amount: 20,
+                ),
+            ],
+        ),
+    ],
+)

@@ -1,0 +1,27 @@
+SpawnRegionCatalogAsset(
+    spawn_regions: [
+        SpawnRegionDescriptorAsset(
+            id: "settlement_start",
+            label: "Settlement Start",
+            slot_policy: required,
+            density: 1,
+            allowed_terrain: [],
+            adjacency_rules: [],
+            spawn_tags: ["settlement", "starter"],
+        ),
+        SpawnRegionDescriptorAsset(
+            id: "wildlife_habitat",
+            label: "Wildlife Habitat",
+            slot_policy: forbidden,
+            density: 6,
+            allowed_terrain: [],
+            adjacency_rules: [
+                (
+                    terrain: "water",
+                    max_distance: 1,
+                ),
+            ],
+            spawn_tags: ["wildlife", "habitat"],
+        ),
+    ],
+)

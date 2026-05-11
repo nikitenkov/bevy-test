@@ -1,0 +1,176 @@
+(
+    surfaces: [
+        (
+            surface_id: "build",
+            overlay_height: Some(380.0),
+            widgets: [
+                (
+                    widget_id: "build_body",
+                    family_id: "container",
+                    payload: (
+                        layout: (row_gap: 8.0),
+                        children: [
+                            (
+                                widget_id: "build_status_text",
+                                family_id: "text",
+                                payload: (
+                                    binding: "build_status",
+                                    default_text: Some(
+                                        "Waiting for settlement state...",
+                                    ),
+                                ),
+                            ),
+                            (
+                                widget_id: "field_summary_text",
+                                family_id: "text",
+                                payload: (
+                                    binding: "field_summary",
+                                    default_text: Some(
+                                        "Fields: no settlement farming data.",
+                                    ),
+                                ),
+                            ),
+                            (
+                                widget_id: "field_catalog",
+                                family_id: "action_catalog",
+                                payload: (
+                                    action_kind_id: "field_designation",
+                                ),
+                            ),
+                            (
+                                widget_id: "build_catalog",
+                                family_id: "action_catalog",
+                                payload: (
+                                    action_kind_id: "build",
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+        ),
+        (
+            surface_id: "tech",
+            overlay_height: Some(352.0),
+            widgets: [
+                (
+                    widget_id: "tech_body",
+                    family_id: "container",
+                    payload: (
+                        layout: (row_gap: 8.0),
+                        children: [
+                            (
+                                widget_id: "unlock_status_text",
+                                family_id: "text",
+                                payload: (
+                                    binding: "unlock_status",
+                                    default_text: Some(
+                                        "",
+                                    ),
+                                ),
+                            ),
+                            (
+                                widget_id: "unlock_catalog",
+                                family_id: "action_catalog",
+                                payload: (
+                                    action_kind_id: "unlock",
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+        ),
+        (
+            surface_id: "priorities",
+            overlay_height: Some(286.0),
+            widgets: [
+                (
+                    widget_id: "priorities_body",
+                    family_id: "container",
+                    payload: (
+                        layout: (row_gap: 8.0),
+                        children: [
+                            (
+                                widget_id: "priority_summary_text",
+                                family_id: "text",
+                                payload: (
+                                    binding: "priority_summary",
+                                    default_text: Some(
+                                        "",
+                                    ),
+                                ),
+                            ),
+                            (
+                                widget_id: "priority_adjustments",
+                                family_id: "adjustment_rows",
+                                payload: (
+                                    group: Priorities,
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+        ),
+        (
+            surface_id: "targets",
+            overlay_height: Some(330.0),
+            widgets: [
+                (
+                    widget_id: "targets_body",
+                    family_id: "container",
+                    payload: (
+                        layout: (row_gap: 8.0),
+                        children: [
+                            (
+                                widget_id: "target_summary_document",
+                                family_id: "target_summary_document",
+                            ),
+                            (
+                                widget_id: "target_adjustments",
+                                family_id: "adjustment_rows",
+                                payload: (
+                                    group: Targets,
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+        ),
+    ],
+    panels: [
+        (
+            id: "build",
+            title: "Build",
+            launcher_label: "Build",
+            hotkey: "B",
+            surface_id: "build",
+        ),
+        (
+            id: "tech",
+            title: "Tech",
+            launcher_label: "Tech",
+            hotkey: "T",
+            surface_id: "tech",
+            header: (
+                title_binding: Some("tech_title"),
+            ),
+        ),
+        (
+            id: "priorities",
+            title: "Priorities",
+            launcher_label: "Priorities",
+            hotkey: "P",
+            surface_id: "priorities",
+        ),
+        (
+            id: "targets",
+            title: "Targets",
+            launcher_label: "Targets",
+            hotkey: "R",
+            surface_id: "targets",
+        ),
+    ],
+)

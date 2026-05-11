@@ -1,0 +1,426 @@
+(
+    nodes: [
+        (
+            id: "loose_pile",
+            label: "Loose Pile",
+            presentation_family: "loose_pile",
+            roles: ["loose_pile"],
+            facets: [
+                (
+                    resource: Any,
+                    access: "adjacent_walkable",
+                ),
+            ],
+        ),
+        (
+            id: "apple_tree",
+            label: "Apple Tree",
+            presentation_family: "apple_tree",
+            occupies_cell: true,
+            forest_wood_lifecycle: Some(
+                (
+                    family_id: "orchard_tree",
+                    layer: "living_tree",
+                ),
+            ),
+            whole_node_respawn: Some(
+                (
+                    respawn_delay: (hours: 168),
+                ),
+            ),
+            forest_lifecycle: Some(
+                (
+                    stump_duration: (hours: 84),
+                    sapling_duration: (hours: 84),
+                ),
+            ),
+            roles: ["orchard_source"],
+            facets: [
+                (
+                    resource: Exact("apples"),
+                    access: "adjacent_walkable",
+                    renewal: Some(
+                        (
+                            max_ready: 6,
+                            regrow_amount: 2,
+                            regrow_interval_hours: 48,
+                        ),
+                    ),
+                    seasonality: Some(
+                        (
+                            spring: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 120,
+                            ),
+                            summer: (
+                                ready_cap: 125,
+                                regrow_units: 100,
+                                regrow_delay: 90,
+                            ),
+                            autumn: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            winter: (
+                                ready_cap: 0,
+                                regrow_units: 0,
+                                regrow_delay: 100,
+                            ),
+                        ),
+                    ),
+                    harvest_work: Some(
+                        (
+                            base_work_duration: (
+                                hours: 1.125,
+                            ),
+                            tool: Some(
+                                (
+                                    resource: "primitive_knife",
+                                    required: false,
+                                    work_duration_with_tool: (
+                                        hours: 0.5625,
+                                    ),
+                                ),
+                            ),
+                        ),
+                    ),
+                ),
+                (
+                    resource: Exact("sticks"),
+                    access: "adjacent_walkable",
+                    drives_forest_lifecycle: true,
+                    renewal: Some(
+                        (
+                            max_ready: 4,
+                            regrow_amount: 1,
+                            regrow_interval_hours: 96,
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "berry_bush",
+            label: "Berry Bush",
+            presentation_family: "berry_bush",
+            roles: ["berry_source"],
+            facets: [
+                (
+                    resource: Exact("berries"),
+                    access: "adjacent_walkable",
+                    renewal: Some(
+                        (
+                            max_ready: 6,
+                            regrow_amount: 2,
+                            regrow_interval_hours: 48,
+                        ),
+                    ),
+                    seasonality: Some(
+                        (
+                            spring: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 120,
+                            ),
+                            summer: (
+                                ready_cap: 125,
+                                regrow_units: 100,
+                                regrow_delay: 90,
+                            ),
+                            autumn: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            winter: (
+                                ready_cap: 0,
+                                regrow_units: 0,
+                                regrow_delay: 100,
+                            ),
+                        ),
+                    ),
+                    harvest_work: Some(
+                        (
+                            base_work_duration: (
+                                hours: 1.125,
+                            ),
+                            tool: Some(
+                                (
+                                    resource: "primitive_knife",
+                                    required: false,
+                                    work_duration_with_tool: (
+                                        hours: 0.5625,
+                                    ),
+                                ),
+                            ),
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "wild_barley_patch",
+            label: "Wild Barley Patch",
+            presentation_family: "wild_barley_patch",
+            roles: ["grain_source"],
+            facets: [
+                (
+                    resource: Exact(
+                        "barley_sheaf",
+                    ),
+                    access: "adjacent_walkable",
+                    seasonality: Some(
+                        (
+                            spring: (
+                                ready_cap: 0,
+                                regrow_units: 0,
+                                regrow_delay: 100,
+                            ),
+                            summer: (
+                                ready_cap: 0,
+                                regrow_units: 0,
+                                regrow_delay: 100,
+                            ),
+                            autumn: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            winter: (
+                                ready_cap: 0,
+                                regrow_units: 0,
+                                regrow_delay: 100,
+                            ),
+                        ),
+                    ),
+                    annual_restock: Some(
+                        (
+                            season: "autumn",
+                            day_of_season: 1,
+                        ),
+                    ),
+                    harvest_work: Some(
+                        (
+                            base_work_duration: (
+                                hours: 1.125,
+                            ),
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "fishing_spot",
+            label: "Fishing Spot",
+            presentation_family: "fishing_spot",
+            roles: ["fishing_source"],
+            facets: [
+                (
+                    resource: Exact("raw_fish"),
+                    access: "shoreline_bank",
+                    renewal: Some(
+                        (
+                            max_ready: 8,
+                            regrow_amount: 2,
+                            regrow_interval_hours: 40,
+                        ),
+                    ),
+                    seasonality: Some(
+                        (
+                            spring: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            summer: (
+                                ready_cap: 110,
+                                regrow_units: 100,
+                                regrow_delay: 90,
+                            ),
+                            autumn: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            winter: (
+                                ready_cap: 60,
+                                regrow_units: 100,
+                                regrow_delay: 150,
+                            ),
+                        ),
+                    ),
+                    harvest_work: Some(
+                        (
+                            base_work_duration: (
+                                hours: 1.875,
+                            ),
+                            tool: Some(
+                                (
+                                    resource: "wooden_harpoon",
+                                    required: false,
+                                    work_duration_with_tool: (
+                                        hours: 0.75,
+                                    ),
+                                ),
+                            ),
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "stick_scrub",
+            label: "Stick Scrub",
+            presentation_family: "stick_scrub",
+            forest_wood_lifecycle: Some(
+                (
+                    family_id: "temperate_woodland",
+                    layer: "stick_scrub",
+                ),
+            ),
+            roles: [
+                "renewable_material_source",
+            ],
+            facets: [
+                (
+                    resource: Exact("sticks"),
+                    access: "adjacent_walkable",
+                    renewal: Some(
+                        (
+                            max_ready: 8,
+                            regrow_amount: 3,
+                            regrow_interval_hours: 72,
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "fallen_timber",
+            label: "Fallen Timber",
+            presentation_family: "fallen_timber",
+            forest_wood_lifecycle: Some(
+                (
+                    family_id: "temperate_woodland",
+                    layer: "fallen_timber",
+                ),
+            ),
+            roles: ["timber_source"],
+            facets: [
+                (
+                    resource: Exact("wood_logs"),
+                    access: "adjacent_walkable",
+                ),
+            ],
+        ),
+        (
+            id: "timber_tree",
+            label: "Timber Tree",
+            presentation_family: "timber_tree",
+            occupies_cell: true,
+            forest_wood_lifecycle: Some(
+                (
+                    family_id: "temperate_woodland",
+                    layer: "living_tree",
+                ),
+            ),
+            whole_node_respawn: Some(
+                (
+                    respawn_delay: (hours: 168),
+                ),
+            ),
+            forest_lifecycle: Some(
+                (
+                    stump_duration: (hours: 84),
+                    sapling_duration: (hours: 84),
+                ),
+            ),
+            roles: [
+                "timber_source",
+                "woodcutting_source",
+            ],
+            facets: [
+                (
+                    resource: Exact("wood_logs"),
+                    access: "adjacent_walkable",
+                    seasonality: Some(
+                        (
+                            spring: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            summer: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            autumn: (
+                                ready_cap: 100,
+                                regrow_units: 100,
+                                regrow_delay: 100,
+                            ),
+                            winter: (
+                                ready_cap: 80,
+                                regrow_units: 100,
+                                regrow_delay: 150,
+                            ),
+                        ),
+                    ),
+                    harvest_work: Some(
+                        (
+                            base_work_duration: (hours: 2.5),
+                            tool: Some(
+                                (
+                                    resource: "stone_axe",
+                                    required: true,
+                                    work_duration_with_tool: (
+                                        hours: 2.5,
+                                    ),
+                                ),
+                            ),
+                        ),
+                    ),
+                ),
+            ],
+        ),
+        (
+            id: "stone_outcrop_harvest",
+            label: "Stone Outcrop",
+            presentation_family: "stone_outcrop",
+            roles: ["stone_source"],
+            facets: [
+                (
+                    resource: Exact("stone"),
+                    access: "adjacent_walkable",
+                ),
+            ],
+        ),
+        (
+            id: "deer_carcass",
+            label: "Deer Carcass",
+            presentation_family: "deer_carcass",
+            roles: ["carcass_source"],
+            facets: [
+                (
+                    resource: Exact("raw_meat"),
+                    access: "adjacent_walkable",
+                ),
+            ],
+        ),
+        (
+            id: "wild_pig_carcass",
+            label: "Wild Pig Carcass",
+            presentation_family: "wild_pig_carcass",
+            roles: ["carcass_source"],
+            facets: [
+                (
+                    resource: Exact("raw_meat"),
+                    access: "adjacent_walkable",
+                ),
+            ],
+        ),
+    ],
+)

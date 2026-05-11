@@ -1,0 +1,246 @@
+(
+    recipes: [
+        (
+            id: "cook_fish",
+            label: "Cook Fish",
+            unlock: Some("food_preparation"),
+            workstation_routes: ["cooking"],
+            inputs: [
+                (
+                    resource: "raw_fish",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "cooked_fish",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 1.25),
+        ),
+        (
+            id: "cook_meat",
+            label: "Cook Meat",
+            unlock: Some("food_preparation"),
+            workstation_routes: ["cooking"],
+            inputs: [
+                (
+                    resource: "raw_meat",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "cooked_meat",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 1.25),
+        ),
+        (
+            id: "thresh_barley_sheaves",
+            label: "Thresh Barley Sheaves",
+            compact_label: Some("Thresh Barley"),
+            unlock: Some("grain_preparation"),
+            workstation_routes: [],
+            inputs: [
+                (
+                    resource: "barley_sheaf",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "barley_grain",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 1.25),
+            portable_work_duration: Some((hours: 1.25)),
+        ),
+        (
+            id: "cook_barley_porridge",
+            label: "Cook Barley Porridge",
+            compact_label: Some("Barley Porridge"),
+            unlock: Some("grain_preparation"),
+            workstation_routes: ["grain_cooking"],
+            inputs: [
+                (
+                    resource: "barley_grain",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "barley_porridge",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 1.75),
+        ),
+        (
+            id: "dry_fish",
+            label: "Dry Fish",
+            unlock: Some("food_preservation"),
+            workstation_routes: ["food_preservation"],
+            workstation_execution_mode: Some(Unattended),
+            inputs: [
+                (
+                    resource: "raw_fish",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "dried_fish",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.25),
+            unattended_start_work_duration: Some((hours: 0.125)),
+            unattended_unload_work_duration: Some((hours: 0.125)),
+        ),
+        (
+            id: "dry_meat",
+            label: "Dry Meat",
+            unlock: Some("food_preservation"),
+            workstation_routes: ["food_preservation"],
+            workstation_execution_mode: Some(Unattended),
+            inputs: [
+                (
+                    resource: "raw_meat",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "dried_meat",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.25),
+            unattended_start_work_duration: Some((hours: 0.125)),
+            unattended_unload_work_duration: Some((hours: 0.125)),
+        ),
+        (
+            id: "craft_wooden_harpoon",
+            label: "Wooden Harpoon",
+            compact_label: Some("Harpoon"),
+            unlock: Some("primitive_crafting"),
+            workstation_routes: ["primitive_crafting"],
+            inputs: [
+                (
+                    resource: "sticks",
+                    amount: 2,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "wooden_harpoon",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.5),
+            portable_work_duration: Some((hours: 3.75)),
+        ),
+        (
+            id: "craft_primitive_knife",
+            label: "Primitive Knife",
+            compact_label: Some("Knife"),
+            unlock: Some("primitive_crafting"),
+            workstation_routes: ["primitive_crafting"],
+            inputs: [
+                (
+                    resource: "stone",
+                    amount: 1,
+                ),
+                (
+                    resource: "sticks",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "primitive_knife",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.1875),
+            portable_work_duration: Some((hours: 3.125)),
+        ),
+        (
+            id: "craft_wooden_spear",
+            label: "Wooden Spear",
+            compact_label: Some("Spear"),
+            unlock: Some("hunting"),
+            workstation_routes: ["primitive_crafting"],
+            inputs: [
+                (
+                    resource: "sticks",
+                    amount: 3,
+                ),
+                (
+                    resource: "stone",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "wooden_spear",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.8125),
+        ),
+        (
+            id: "craft_stone_axe",
+            label: "Stone Axe",
+            compact_label: Some("Axe"),
+            unlock: Some("stone_toolmaking"),
+            workstation_routes: ["primitive_crafting"],
+            inputs: [
+                (
+                    resource: "sticks",
+                    amount: 1,
+                ),
+                (
+                    resource: "stone",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "stone_axe",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.5),
+        ),
+        (
+            id: "craft_primitive_spud",
+            label: "Primitive Spud",
+            compact_label: Some("Spud"),
+            unlock: Some("cultivation"),
+            workstation_routes: ["primitive_crafting"],
+            inputs: [
+                (
+                    resource: "sticks",
+                    amount: 2,
+                ),
+                (
+                    resource: "stone",
+                    amount: 1,
+                ),
+            ],
+            outputs: [
+                (
+                    resource: "primitive_spud",
+                    amount: 1,
+                ),
+            ],
+            work_duration: (hours: 2.5),
+            portable_work_duration: Some((hours: 3.4375)),
+        ),
+    ],
+)

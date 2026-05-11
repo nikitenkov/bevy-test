@@ -1,0 +1,140 @@
+WildlifeSpeciesCatalogAsset(
+    species: [
+        WildlifeSpeciesAsset(
+            id: "deer",
+            label: "Deer",
+            visual_family: "wildlife:deer",
+            ecology: (
+                prey_role: Herbivore,
+                predator_diet: None,
+            ),
+            hunt: Some(
+                WildlifeHuntAsset(
+                    carcass_node: "deer_carcass",
+                    yield_amount: 10,
+                ),
+            ),
+            reproduction: Some(
+                WildlifeReproductionAsset(
+                    enabled: true,
+                    gestation_duration: (hours: 1080),
+                    birth_cooldown: (hours: 2880),
+                    juvenile_maturation_duration: (hours: 5760),
+                    litter_size: WildlifeLitterSizeAsset(
+                        min: 1,
+                        max: 2,
+                    ),
+                    sex_ratio: WildlifeSexRatioAsset(
+                        male_weight: 1,
+                        female_weight: 1,
+                    ),
+                    juvenile_movement_multiplier: 0.75,
+                    juvenile_scale_multiplier: 0.65,
+                    stage_hunt_policy: WildlifeStageHuntPolicyAsset(
+                        juvenile: WildlifeStageHuntAsset(
+                            huntable: false,
+                            yield_multiplier: 0.0,
+                        ),
+                        adult: WildlifeStageHuntAsset(
+                            huntable: true,
+                            yield_multiplier: 1.0,
+                        ),
+                    ),
+                    capacity_hints: WildlifeCarryingCapacityAsset(
+                        target_population: 12,
+                        max_population: 18,
+                    ),
+                ),
+            ),
+        ),
+        WildlifeSpeciesAsset(
+            id: "wild_pig",
+            label: "Wild Pig",
+            visual_family: "wildlife:wild_pig",
+            ecology: (
+                prey_role: Herbivore,
+                predator_diet: None,
+            ),
+            hunt: Some(
+                WildlifeHuntAsset(
+                    carcass_node: "wild_pig_carcass",
+                    yield_amount: 12,
+                ),
+            ),
+            reproduction: Some(
+                WildlifeReproductionAsset(
+                    enabled: true,
+                    gestation_duration: (hours: 360),
+                    birth_cooldown: (hours: 1440),
+                    juvenile_maturation_duration: (hours: 2880),
+                    litter_size: WildlifeLitterSizeAsset(
+                        min: 2,
+                        max: 4,
+                    ),
+                    sex_ratio: WildlifeSexRatioAsset(
+                        male_weight: 1,
+                        female_weight: 1,
+                    ),
+                    juvenile_movement_multiplier: 0.8,
+                    juvenile_scale_multiplier: 0.55,
+                    stage_hunt_policy: WildlifeStageHuntPolicyAsset(
+                        juvenile: WildlifeStageHuntAsset(
+                            huntable: false,
+                            yield_multiplier: 0.0,
+                        ),
+                        adult: WildlifeStageHuntAsset(
+                            huntable: true,
+                            yield_multiplier: 1.0,
+                        ),
+                    ),
+                    capacity_hints: WildlifeCarryingCapacityAsset(
+                        target_population: 8,
+                        max_population: 12,
+                    ),
+                ),
+            ),
+        ),
+        WildlifeSpeciesAsset(
+            id: "wolf",
+            label: "Wolf",
+            visual_family: "wildlife:wolf",
+            ecology: (
+                prey_role: NotPrey,
+                predator_diet: Some(HerbivoreWildlife),
+            ),
+            hunt: None,
+            reproduction: Some(
+                WildlifeReproductionAsset(
+                    enabled: true,
+                    gestation_duration: (hours: 1512),
+                    birth_cooldown: (hours: 4320),
+                    juvenile_maturation_duration: (hours: 4320),
+                    litter_size: WildlifeLitterSizeAsset(
+                        min: 3,
+                        max: 6,
+                    ),
+                    sex_ratio: WildlifeSexRatioAsset(
+                        male_weight: 1,
+                        female_weight: 1,
+                    ),
+                    juvenile_movement_multiplier: 0.85,
+                    juvenile_scale_multiplier: 0.6,
+                    stage_hunt_policy: WildlifeStageHuntPolicyAsset(
+                        juvenile: WildlifeStageHuntAsset(
+                            huntable: false,
+                            yield_multiplier: 0.0,
+                        ),
+                        adult: WildlifeStageHuntAsset(
+                            huntable: false,
+                            yield_multiplier: 0.0,
+                        ),
+                    ),
+                    capacity_hints: WildlifeCarryingCapacityAsset(
+                        target_population: 6,
+                        max_population: 10,
+                    ),
+                ),
+            ),
+        ),
+    ],
+)

@@ -1,0 +1,451 @@
+(
+    building: (
+        pieces: [
+            (
+                label: "GroundContact",
+                mesh: Disk,
+                material: "ground_contact",
+                pose: (
+                    offset: (0.0, -0.12, 0.0),
+                    scale: (
+                        1.6016,
+                        1.0,
+                        1.6016,
+                    ),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "StoneRingNorth",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.0, 0.10, -0.52),
+                    scale: (0.42, 0.12, 0.22),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "StoneRingSouth",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.0, 0.10, 0.52),
+                    scale: (0.42, 0.12, 0.22),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "StoneRingWest",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (-0.52, 0.10, 0.0),
+                    scale: (0.22, 0.12, 0.42),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "StoneRingEast",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.52, 0.10, 0.0),
+                    scale: (0.22, 0.12, 0.42),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "CrossLogNorthEast",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.18, 0.12, 0.14),
+                    scale: (0.52, 0.08, 0.12),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "CrossLogSouthWest",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (-0.18, 0.12, -0.14),
+                    scale: (0.52, 0.08, 0.12),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "AshBed",
+                mesh: Cuboid,
+                material: "ash",
+                pose: (
+                    offset: (0.0, 0.08, 0.0),
+                    scale: (0.54, 0.08, 0.36),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "Ember",
+                mesh: Sphere,
+                material: "ember",
+                pose: (
+                    offset: (0.0, 0.16, 0.0),
+                    scale: (0.42, 0.42, 0.42),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "TripodNorth",
+                mesh: Cylinder,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.54, -0.18),
+                    scale: (0.12, 0.96, 0.12),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "TripodSouthWest",
+                mesh: Cylinder,
+                material: "material_node",
+                pose: (
+                    offset: (-0.26, 0.50, 0.22),
+                    scale: (0.11, 0.90, 0.11),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "TripodSouthEast",
+                mesh: Cylinder,
+                material: "material_node",
+                pose: (
+                    offset: (0.26, 0.50, 0.22),
+                    scale: (0.11, 0.90, 0.11),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "CookingBar",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.88, 0.0),
+                    scale: (0.62, 0.08, 0.08),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "HangingPot",
+                mesh: Sphere,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.60, 0.02),
+                    scale: (0.28, 0.34, 0.28),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+        ],
+    ),
+    site: (
+        pieces: [
+            (
+                label: "Marker",
+                mesh: Disk,
+                material: "site",
+                pose: (
+                    offset: (0.0, -0.08, 0.0),
+                    scale: (2.38, 1.0, 2.38),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "NorthStone",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.0, 0.16, -0.56),
+                    scale: (0.34, 0.14, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthStone",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.0, 0.16, 0.56),
+                    scale: (0.34, 0.14, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "WestStone",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (-0.56, 0.16, 0.0),
+                    scale: (0.18, 0.14, 0.34),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "EastStone",
+                mesh: Cuboid,
+                material: "stone",
+                pose: (
+                    offset: (0.56, 0.16, 0.0),
+                    scale: (0.18, 0.14, 0.34),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "LogNorthEast",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.18, 0.14, 0.16),
+                    scale: (0.54, 0.10, 0.14),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "LogSouthWest",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (-0.18, 0.14, -0.16),
+                    scale: (0.54, 0.10, 0.14),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "AshBed",
+                mesh: Cuboid,
+                material: "ash",
+                pose: (
+                    offset: (0.0, 0.10, 0.0),
+                    scale: (0.42, 0.04, 0.28),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "Ember",
+                mesh: Sphere,
+                material: "ember",
+                pose: (
+                    offset: (0.0, 0.18, 0.0),
+                    scale: (0.28, 0.28, 0.28),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+        ],
+    ),
+)

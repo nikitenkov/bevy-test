@@ -1,0 +1,14 @@
+ProceduralStartPresetAsset(
+    id: "bounded_v1",
+    label: "Bounded start (v1)",
+    description: "A deterministic balanced bounded procedural start tuned for the seeded-camp opening across classic river, shoreline shelf, and pass-bias geographies while preserving nearby renewable food and wood, farther stone pressure, and readable deer and wild-pig habitats.",
+    world_grammar: WorldGrammarSelectionAsset(
+        grammar_id: "seeded_camp_bounded_v1",
+        selector_id: "all_bounded_worlds_v1",
+    ),
+    start_policy_id: "seeded_camp_v1",
+    map_name: "Generated Bounded Start",
+    starting_season: Autumn,
+    default_seed_policy: Fixed(0),
+    retry_policy: RetryPolicyAsset(max_attempts: 3),
+)

@@ -1,0 +1,14 @@
+ProceduralStartPresetAsset(
+    id: "ridge_push_v1",
+    label: "Bounded start - Ridge push",
+    description: "A leaner opening across river and highland-pass bounded profiles with thinner nearby salvage, stronger farther material pulls, and faster pressure to leave the camp for follow-up hauls.",
+    world_grammar: WorldGrammarSelectionAsset(
+        grammar_id: "seeded_camp_bounded_v1",
+        selector_id: "ridge_push_worlds_v1",
+    ),
+    start_policy_id: "seeded_camp_v1",
+    map_name: "Generated Ridge Push",
+    starting_season: Autumn,
+    default_seed_policy: Fixed(22),
+    retry_policy: RetryPolicyAsset(max_attempts: 3),
+)

@@ -1,0 +1,493 @@
+(
+    default_pose: "idle",
+    poses: {
+        "idle": (
+            blend: (
+                carry_weight: 0.0,
+                work_weight: 0.0,
+                activation_threshold: 0.0,
+                blend_order: 0,
+                selection_priority: 0,
+            ),
+            rig: (
+                ground_contact_offset: (0.0, -0.37, 0.0),
+                ground_contact_scale: (0.72, 1.0, 0.52),
+                head: (
+                    offset: (0.0, 0.54, 0.0),
+                    scale: (0.30, 0.30, 0.30),
+                    pivot: (0.0, -0.15, 0.0),
+                    rotation: Some(
+                        (
+                            0.0,
+                            0.0,
+                            -0.05,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                shoulders: (
+                    offset: (0.0, 0.20, 0.0),
+                    scale: (0.56, 0.12, 0.26),
+                    pivot: (0.0, 0.06, 0.0),
+                    rotation: Some(
+                        (0.04, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_arm: (
+                    offset: (-0.26, 0.04, 0.0),
+                    scale: (0.12, 0.34, 0.12),
+                    pivot: (0.0, 0.17, 0.0),
+                    rotation: Some(
+                        (
+                            0.03,
+                            0.0,
+                            0.12,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_arm: (
+                    offset: (0.26, 0.02, 0.0),
+                    scale: (0.12, 0.34, 0.12),
+                    pivot: (0.0, 0.17, 0.0),
+                    rotation: Some(
+                        (
+                            -0.02,
+                            0.0,
+                            -0.10,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                waist_band: (
+                    offset: (0.0, -0.02, 0.0),
+                    scale: (0.32, 0.08, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    rotation: Some(
+                        (0.0, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_leg: (
+                    offset: (-0.10, -0.26, 0.0),
+                    scale: (0.12, 0.28, 0.12),
+                    pivot: (0.0, 0.14, 0.0),
+                    rotation: Some(
+                        (
+                            -0.03,
+                            0.0,
+                            0.05,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_leg: (
+                    offset: (0.10, -0.26, 0.0),
+                    scale: (0.12, 0.28, 0.12),
+                    pivot: (0.0, 0.14, 0.0),
+                    rotation: Some(
+                        (
+                            0.03,
+                            0.0,
+                            -0.05,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                satchel: Some(
+                    (
+                        offset: (
+                            -0.20,
+                            -0.08,
+                            -0.04,
+                        ),
+                        scale: (
+                            0.20,
+                            0.22,
+                            0.14,
+                        ),
+                        pivot: (0.0, 0.11, 0.0),
+                        rotation: Some(
+                            (
+                                0.08,
+                                0.0,
+                                -0.10,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+                satchel_strap: Some(
+                    (
+                        offset: (
+                            -0.06,
+                            0.12,
+                            -0.04,
+                        ),
+                        scale: (
+                            0.10,
+                            0.34,
+                            0.08,
+                        ),
+                        pivot: (0.0, 0.17, 0.0),
+                        rotation: Some(
+                            (
+                                0.02,
+                                0.0,
+                                -0.06,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+                carry_bundle: None,
+                carry_strap: None,
+                work_apron: None,
+                tool_blank: None,
+            ),
+        ),
+        "carrying": (
+            blend: (
+                carry_weight: 1.0,
+                work_weight: 0.0,
+                activation_threshold: 0.25,
+                blend_order: 1,
+                selection_priority: 2,
+            ),
+            rig: (
+                ground_contact_offset: (0.05, -0.39, 0.0),
+                ground_contact_scale: (0.84, 1.0, 0.60),
+                head: (
+                    offset: (-0.02, 0.52, 0.0),
+                    scale: (0.29, 0.29, 0.29),
+                    pivot: (0.0, -0.145, 0.0),
+                    rotation: Some(
+                        (
+                            0.16,
+                            0.0,
+                            -0.03,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                shoulders: (
+                    offset: (0.04, 0.18, 0.0),
+                    scale: (0.64, 0.12, 0.28),
+                    pivot: (0.0, 0.06, 0.0),
+                    rotation: Some(
+                        (0.13, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_arm: (
+                    offset: (-0.28, -0.02, 0.02),
+                    scale: (0.12, 0.30, 0.12),
+                    pivot: (0.0, 0.15, 0.0),
+                    rotation: Some(
+                        (
+                            0.16,
+                            0.0,
+                            0.20,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_arm: (
+                    offset: (0.24, 0.10, -0.02),
+                    scale: (0.14, 0.24, 0.12),
+                    pivot: (0.0, 0.12, 0.0),
+                    rotation: Some(
+                        (
+                            -0.34,
+                            0.0,
+                            -0.56,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                waist_band: (
+                    offset: (0.04, -0.04, 0.0),
+                    scale: (0.34, 0.08, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    rotation: Some(
+                        (0.04, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_leg: (
+                    offset: (-0.11, -0.26, 0.0),
+                    scale: (0.12, 0.26, 0.12),
+                    pivot: (0.0, 0.13, 0.0),
+                    rotation: Some(
+                        (
+                            0.02,
+                            0.0,
+                            0.06,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_leg: (
+                    offset: (0.11, -0.26, 0.0),
+                    scale: (0.12, 0.26, 0.12),
+                    pivot: (0.0, 0.13, 0.0),
+                    rotation: Some(
+                        (
+                            0.02,
+                            0.0,
+                            -0.06,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                satchel: None,
+                satchel_strap: None,
+                carry_bundle: Some(
+                    (
+                        offset: (
+                            0.32,
+                            -0.04,
+                            0.08,
+                        ),
+                        scale: (
+                            0.30,
+                            0.22,
+                            0.20,
+                        ),
+                        pivot: (0.0, 0.11, 0.0),
+                        rotation: Some(
+                            (
+                                -0.16,
+                                0.0,
+                                -0.22,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+                carry_strap: Some(
+                    (
+                        offset: (
+                            0.14,
+                            0.16,
+                            0.06,
+                        ),
+                        scale: (
+                            0.10,
+                            0.34,
+                            0.08,
+                        ),
+                        pivot: (0.0, 0.17, 0.0),
+                        rotation: Some(
+                            (
+                                -0.06,
+                                0.0,
+                                -0.28,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+                work_apron: None,
+                tool_blank: None,
+            ),
+        ),
+        "working": (
+            blend: (
+                carry_weight: 0.0,
+                work_weight: 1.0,
+                activation_threshold: 0.25,
+                blend_order: 2,
+                selection_priority: 1,
+            ),
+            rig: (
+                ground_contact_offset: (0.0, -0.35, 0.03),
+                ground_contact_scale: (0.90, 1.0, 0.64),
+                head: (
+                    offset: (0.04, 0.46, 0.04),
+                    scale: (0.27, 0.27, 0.27),
+                    pivot: (0.0, -0.135, 0.0),
+                    rotation: Some(
+                        (
+                            0.24,
+                            0.0,
+                            0.05,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                shoulders: (
+                    offset: (0.02, 0.14, 0.02),
+                    scale: (0.60, 0.12, 0.28),
+                    pivot: (0.0, 0.06, 0.0),
+                    rotation: Some(
+                        (0.22, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_arm: (
+                    offset: (-0.30, 0.10, 0.02),
+                    scale: (0.10, 0.28, 0.12),
+                    pivot: (0.0, 0.14, 0.0),
+                    rotation: Some(
+                        (
+                            0.14,
+                            0.0,
+                            0.46,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_arm: (
+                    offset: (0.22, -0.02, 0.10),
+                    scale: (0.12, 0.32, 0.12),
+                    pivot: (0.0, 0.16, 0.0),
+                    rotation: Some(
+                        (
+                            -0.42,
+                            0.0,
+                            -0.14,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                waist_band: (
+                    offset: (0.0, -0.06, 0.04),
+                    scale: (0.32, 0.08, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    rotation: Some(
+                        (0.08, 0.0, 0.0),
+                    ),
+                    quat: None,
+                ),
+                left_leg: (
+                    offset: (-0.14, -0.24, 0.10),
+                    scale: (0.12, 0.26, 0.12),
+                    pivot: (0.0, 0.13, 0.0),
+                    rotation: Some(
+                        (
+                            -0.05,
+                            0.0,
+                            0.10,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                right_leg: (
+                    offset: (0.12, -0.22, -0.04),
+                    scale: (0.12, 0.24, 0.12),
+                    pivot: (0.0, 0.12, 0.0),
+                    rotation: Some(
+                        (
+                            0.10,
+                            0.0,
+                            -0.08,
+                        ),
+                    ),
+                    quat: None,
+                ),
+                satchel: None,
+                satchel_strap: None,
+                carry_bundle: None,
+                carry_strap: None,
+                work_apron: Some(
+                    (
+                        offset: (
+                            0.0,
+                            -0.10,
+                            0.10,
+                        ),
+                        scale: (
+                            0.32,
+                            0.28,
+                            0.12,
+                        ),
+                        pivot: (0.0, 0.14, 0.0),
+                        rotation: Some(
+                            (
+                                0.14,
+                                0.0,
+                                0.0,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+                tool_blank: Some(
+                    (
+                        offset: (
+                            0.38,
+                            0.06,
+                            0.18,
+                        ),
+                        scale: (
+                            0.10,
+                            0.48,
+                            0.10,
+                        ),
+                        pivot: (0.0, 0.24, 0.0),
+                        rotation: Some(
+                            (
+                                -0.44,
+                                0.0,
+                                -0.30,
+                            ),
+                        ),
+                        quat: None,
+                    ),
+                ),
+            ),
+        ),
+    },
+    dead: [
+        (
+            label: "GroundContact",
+            mesh: Disk,
+            material: "ground_contact",
+            pose: (
+                offset: (0.0, -0.10, 0.0),
+                scale: (0.82, 1.0, 0.52),
+                pivot: (0.0, 0.0, 0.0),
+                rotation: None,
+                quat: None,
+            ),
+        ),
+        (
+            label: "Head",
+            mesh: Sphere,
+            material: "dead_citizen",
+            pose: (
+                offset: (0.24, 0.10, 0.0),
+                scale: (0.20, 0.20, 0.20),
+                pivot: (0.0, 0.0, 0.0),
+                rotation: None,
+                quat: None,
+            ),
+        ),
+        (
+            label: "Shroud",
+            mesh: Cuboid,
+            material: "cloth",
+            pose: (
+                offset: (-0.06, 0.06, 0.0),
+                scale: (0.42, 0.14, 0.24),
+                pivot: (0.0, 0.0, 0.0),
+                rotation: None,
+                quat: None,
+            ),
+        ),
+        (
+            label: "Fold",
+            mesh: Cuboid,
+            material: "cloth",
+            pose: (
+                offset: (-0.24, 0.04, 0.0),
+                scale: (0.20, 0.10, 0.20),
+                pivot: (0.0, 0.0, 0.0),
+                rotation: None,
+                quat: None,
+            ),
+        ),
+    ],
+)

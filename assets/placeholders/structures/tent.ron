@@ -1,0 +1,434 @@
+(
+    building: (
+        pieces: [
+            (
+                label: "Marker",
+                mesh: Disk,
+                material: "building_marker",
+                pose: (
+                    offset: (0.0, -0.84, 0.0),
+                    scale: (
+                        2.4624,
+                        1.0,
+                        2.2656,
+                    ),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "GroundContact",
+                mesh: Disk,
+                material: "ground_contact",
+                pose: (
+                    offset: (0.0, -0.90, 0.0),
+                    scale: (
+                        2.2464,
+                        1.0,
+                        2.0352,
+                    ),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "RidgePole",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 1.06, 0.08),
+                    scale: (0.18, 0.08, 2.06),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.0),
+                    ),
+                ),
+            ),
+            (
+                label: "FrontPole",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.14, -0.84),
+                    scale: (0.10, 1.04, 0.10),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.0),
+                    ),
+                ),
+            ),
+            (
+                label: "RearPole",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (0.0, 0.14, 0.90),
+                    scale: (0.10, 0.94, 0.10),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.0),
+                    ),
+                ),
+            ),
+            (
+                label: "LeftCanvas",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (-0.54, 0.54, 0.04),
+                    scale: (1.08, 0.08, 2.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.60),
+                    ),
+                ),
+            ),
+            (
+                label: "RightCanvas",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (0.54, 0.54, 0.04),
+                    scale: (1.08, 0.08, 2.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (
+                            0.0,
+                            0.0,
+                            -0.60,
+                        ),
+                    ),
+                ),
+            ),
+            (
+                label: "EntryFlapLeft",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (-0.22, 0.04, -0.98),
+                    scale: (0.46, 0.64, 0.08),
+                    pivot: (0.0, 0.32, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.18),
+                    ),
+                ),
+            ),
+            (
+                label: "EntryFlapRight",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (0.22, 0.04, -0.98),
+                    scale: (0.46, 0.64, 0.08),
+                    pivot: (0.0, 0.32, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (
+                            0.0,
+                            0.0,
+                            -0.18,
+                        ),
+                    ),
+                ),
+            ),
+            (
+                label: "Bedroll",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, -0.48, 0.32),
+                    scale: (0.86, 0.18, 0.66),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "PackRoll",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (0.58, -0.44, 0.52),
+                    scale: (0.28, 0.20, 0.42),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "FrontGuylineLeft",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (
+                        -0.92,
+                        -0.10,
+                        -0.84,
+                    ),
+                    scale: (0.64, 0.03, 0.03),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.36),
+                    ),
+                ),
+            ),
+            (
+                label: "FrontGuylineRight",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.92, -0.10, -0.84),
+                    scale: (0.64, 0.03, 0.03),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (
+                            0.0,
+                            0.0,
+                            -0.36,
+                        ),
+                    ),
+                ),
+            ),
+        ],
+    ),
+    site: (
+        pieces: [
+            (
+                label: "NorthGroundLine",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.12, -1.06),
+                    scale: (2.12, 0.08, 0.16),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "SouthGroundLine",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.12, 1.06),
+                    scale: (2.12, 0.08, 0.16),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "FrontPoleBlank",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (-0.18, 0.52, -0.62),
+                    scale: (0.09, 0.74, 0.09),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "RearPoleBlank",
+                mesh: Cylinder,
+                material: "hardware",
+                pose: (
+                    offset: (0.18, 0.46, 0.70),
+                    scale: (0.09, 0.64, 0.09),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "RidgePoleBlank",
+                mesh: Cuboid,
+                material: "material_node",
+                pose: (
+                    offset: (0.0, 0.28, 0.06),
+                    scale: (0.22, 0.08, 1.68),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.22),
+                    ),
+                ),
+            ),
+            (
+                label: "CanvasBundle",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (-0.52, 0.20, 0.14),
+                    scale: (0.88, 0.24, 0.58),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "PoleBundle",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.62, 0.18, -0.18),
+                    scale: (0.90, 0.14, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "StakeBundle",
+                mesh: Cuboid,
+                material: "landmark_trim",
+                pose: (
+                    offset: (0.62, 0.18, 0.40),
+                    scale: (0.42, 0.16, 0.18),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "EntryMat",
+                mesh: Cuboid,
+                material: "cloth",
+                pose: (
+                    offset: (0.0, 0.12, -0.86),
+                    scale: (0.74, 0.04, 0.34),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: Some(
+                        (
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                        ),
+                    ),
+                    rotation: None,
+                ),
+            ),
+            (
+                label: "LeftGuylineBlank",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (-0.92, 0.18, -0.54),
+                    scale: (0.54, 0.03, 0.03),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (0.0, 0.0, 0.24),
+                    ),
+                ),
+            ),
+            (
+                label: "RightGuylineBlank",
+                mesh: Cuboid,
+                material: "hardware",
+                pose: (
+                    offset: (0.92, 0.18, -0.54),
+                    scale: (0.54, 0.03, 0.03),
+                    pivot: (0.0, 0.0, 0.0),
+                    quat: None,
+                    rotation: Some(
+                        (
+                            0.0,
+                            0.0,
+                            -0.24,
+                        ),
+                    ),
+                ),
+            ),
+        ],
+    ),
+)

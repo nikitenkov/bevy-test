@@ -1,0 +1,32 @@
+(
+    profiles: {
+        "stone_outcrop": (
+            mesh: Cuboid,
+            material: "stone",
+            cell_width: 4,
+            cell_height: 3,
+            primary_label: "StoneClusterPrimary",
+            secondary_label: "StoneClusterSecondary",
+            variants: [
+                (
+                    height: 0.12,
+                    scale: (0.72, 0.24, 0.56),
+                ),
+                (
+                    height: 0.16,
+                    scale: (0.94, 0.32, 0.66),
+                ),
+                (
+                    height: 0.10,
+                    scale: (0.58, 0.20, 0.46),
+                ),
+            ],
+        ),
+    },
+    visuals: {
+        "stone_outcrop": "stone_outcrop",
+        "ridge": "stone_outcrop",
+        "shelf": "stone_outcrop",
+        "boundary_bluff": "stone_outcrop",
+    },
+)

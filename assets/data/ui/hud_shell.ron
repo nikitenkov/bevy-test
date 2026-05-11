@@ -1,0 +1,151 @@
+(
+    shell_slots: [
+        (
+            slot: summary,
+            surface_id: "summary_panel",
+        ),
+        (
+            slot: season,
+            surface_id: "season_panel",
+        ),
+        (
+            slot: time,
+            surface_id: "time_panel",
+        ),
+        (
+            slot: summary_footer,
+            surface_id: "summary_footer_panel",
+        ),
+        (
+            slot: management_launcher,
+            surface_id: "management_launcher",
+        ),
+        (
+            slot: inspection,
+            surface_id: "inspection_panel",
+        ),
+    ],
+    surfaces: [
+        (
+            surface_id: "summary_panel",
+            widgets: [
+                (
+                    widget_id: "summary_text",
+                    family_id: "text",
+                    payload: (
+                        binding: "summary",
+                        default_text: Some(
+                            "Waiting for settlement state...",
+                        ),
+                        font_size: 14.5,
+                        tone: primary,
+                    ),
+                ),
+            ],
+        ),
+        (
+            surface_id: "summary_footer_panel",
+            widgets: [
+                (
+                    widget_id: "summary_footer",
+                    family_id: "container",
+                    payload: (
+                        layout: (row_gap: 4.0),
+                        children: [
+                            (
+                                widget_id: "summary_stock",
+                                family_id: "resource_chips",
+                                payload: (
+                                    kind: stock_summary,
+                                ),
+                            ),
+                            (
+                                widget_id: "warning_banner",
+                                family_id: "warning_banner",
+                                payload: (
+                                    binding: "warning",
+                                    default_text: Some(
+                                        "No urgent warnings.",
+                                    ),
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+            ],
+        ),
+        (
+            surface_id: "season_panel",
+            widgets: [
+                (
+                    widget_id: "season_header_row",
+                    family_id: "container",
+                    payload: (
+                        layout: (
+                            direction: row,
+                            justify_content: space_between,
+                            align_items: center,
+                            column_gap: 8.0,
+                        ),
+                        children: [
+                            (
+                                widget_id: "season_current_icon",
+                                family_id: "season_icon",
+                            ),
+                            (
+                                widget_id: "simulation_speed_text",
+                                family_id: "text",
+                                payload: (
+                                    binding: "simulation_speed",
+                                    default_text: Some(
+                                        "1x",
+                                    ),
+                                    font_size: 11.0,
+                                    tone: muted,
+                                ),
+                            ),
+                        ],
+                    ),
+                ),
+                (
+                    widget_id: "season_progress",
+                    family_id: "season_progress",
+                ),
+            ],
+        ),
+        (
+            surface_id: "time_panel",
+            widgets: [],
+        ),
+        (
+            surface_id: "management_launcher",
+            widgets: [
+                (
+                    widget_id: "management_launcher_buttons",
+                    family_id: "management_launcher_buttons",
+                ),
+            ],
+        ),
+        (
+            surface_id: "inspection_panel",
+            widgets: [
+                (
+                    widget_id: "inspection_title_text",
+                    family_id: "text",
+                    payload: (
+                        binding: "inspection_title",
+                        default_text: Some(
+                            "Inspection",
+                        ),
+                        font_size: 14.5,
+                        tone: accent,
+                    ),
+                ),
+                (
+                    widget_id: "inspection_document",
+                    family_id: "inspection_document",
+                ),
+            ],
+        ),
+    ],
+)

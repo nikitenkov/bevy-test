@@ -1,0 +1,1538 @@
+[
+  {
+    "id": "citizen_hut_scale",
+    "label": "Citizen and hut scale",
+    "description": "Citizen beside a hut to validate body scale against the first shelter.",
+    "camera": "comparison",
+    "focus": { "x": 0.0, "y": -0.4 },
+    "extent": 4.6,
+    "stage_size": 12.0,
+    "objects": [
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -1, "y": -1 }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen",
+        "world_position": { "x": -2.1, "y": 1.5 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      }
+    ]
+  },
+  {
+    "id": "citizen_group_lineup",
+    "label": "Citizen group lineup",
+    "description": "Small citizen lineup to review crowd readability, overlap, and life-state separation at comparison framing.",
+    "camera": "comparison",
+    "focus": { "x": 0.0, "y": 0.4 },
+    "extent": 6.8,
+    "stage_size": 16.0,
+    "objects": [
+      {
+        "type": "citizen",
+        "label": "Citizen Left",
+        "world_position": { "x": -4.2, "y": 0.2 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carrying",
+        "world_position": { "x": -1.6, "y": 1.2 },
+        "life_state": "alive",
+        "pose_id": "carrying"
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Working",
+        "world_position": { "x": 1.4, "y": 0.4 },
+        "life_state": "alive",
+        "pose_id": "working"
+      },
+      {
+        "type": "citizen",
+        "label": "Dead Citizen",
+        "world_position": { "x": 4.2, "y": -0.2 },
+        "life_state": "dead",
+        "pose_id": "idle"
+      }
+    ]
+  },
+  {
+    "id": "citizen_locomotion_lineup",
+    "label": "Citizen locomotion lineup",
+    "description": "Comparison framing for idle, walking, and loaded-walk citizen poses with explicit facing and gait phases.",
+    "camera": "comparison",
+    "focus": { "x": 0.2, "y": 0.7 },
+    "extent": 7.6,
+    "stage_size": 18.0,
+    "objects": [
+      {
+        "type": "citizen",
+        "label": "Citizen Idle",
+        "world_position": { "x": -4.8, "y": 0.2 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": { "root_yaw": -0.3 }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Walk Step A",
+        "world_position": { "x": -1.8, "y": 1.1 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.62,
+            "locomotion_blend": 1.0,
+            "gait_phase": 1.5707963267948966
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Walk Step B",
+        "world_position": { "x": 1.3, "y": 0.1 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.92,
+            "locomotion_blend": 1.0,
+            "gait_phase": 4.71238898038469
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carry Walk",
+        "world_position": { "x": 4.8, "y": 1.0 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.38,
+            "locomotion_blend": 0.95,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "wildlife_locomotion_lineup",
+    "label": "Wildlife locomotion lineup",
+    "description": "Comparison framing for adult and juvenile deer and wild pig poses with explicit yaw and gait phases.",
+    "camera": "comparison",
+    "focus": { "x": 0.2, "y": 0.8 },
+    "extent": 8.2,
+    "stage_size": 18.0,
+    "objects": [
+      {
+        "type": "wildlife",
+        "label": "Deer Adult Idle",
+        "world_position": { "x": -5.4, "y": 0.3 },
+        "species_id": "deer",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": -0.24 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Deer Juvenile Idle",
+        "world_position": { "x": -3.7, "y": 0.9 },
+        "species_id": "deer",
+        "life_state": "alive",
+        "maturity_stage": "juvenile",
+        "motion": { "root_yaw": -0.18 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Deer Adult Roam",
+        "world_position": { "x": -1.7, "y": 1.4 },
+        "species_id": "deer",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": {
+          "root_yaw": 0.76,
+          "locomotion_blend": 1.0,
+          "gait_phase": 1.5707963267948966
+        }
+      },
+      {
+        "type": "wildlife",
+        "label": "Wild Pig Adult Idle",
+        "world_position": { "x": 1.4, "y": 0.2 },
+        "species_id": "wild_pig",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": -0.52 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Wild Pig Juvenile Idle",
+        "world_position": { "x": 3.1, "y": 0.8 },
+        "species_id": "wild_pig",
+        "life_state": "alive",
+        "maturity_stage": "juvenile",
+        "motion": { "root_yaw": -0.44 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Wild Pig Adult Roam",
+        "world_position": { "x": 5.0, "y": 1.4 },
+        "species_id": "wild_pig",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": {
+          "root_yaw": 0.42,
+          "locomotion_blend": 0.95,
+          "gait_phase": 2.356194490192345
+        }
+      }
+    ]
+  },
+  {
+    "id": "building_roster_comparison",
+    "label": "Building roster comparison",
+    "description": "Citizen, shelter, storage, and workstation placeholders together to compare proportions across the full building roster.",
+    "camera": "comparison",
+    "focus": { "x": 0.6, "y": 0.7 },
+    "extent": 8.4,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "catalog_building_roster",
+        "first_row_origin": { "x": -11, "y": -1 },
+        "second_row_origin": { "x": 1, "y": 3 },
+        "first_row_len": 4,
+        "column_spacing": 5
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen",
+        "world_position": { "x": -2.2, "y": 3.2 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      }
+    ]
+  },
+  {
+    "id": "resource_node_comparison",
+    "label": "Resource node comparison",
+    "description": "Apple, stump, sapling, live timber, and fallen timber nodes together to compare orchard, regrowth, woodcutting, and ground-log silhouettes.",
+    "camera": "comparison",
+    "focus": { "x": 0.0, "y": 1.25 },
+    "extent": 6.8,
+    "stage_size": 10.0,
+    "objects": [
+      {
+        "type": "authored_resource_node",
+        "label": "Apple Tree",
+        "node_kind_id": "apple_tree",
+        "resource_id": "apples",
+        "position": { "x": -6, "y": 0 },
+        "remaining": 6
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Forest Stump",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": -3, "y": 0 },
+        "remaining": 0,
+        "forest_stage": "stump"
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Forest Sapling",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 0, "y": 0 },
+        "remaining": 0,
+        "forest_stage": "sapling"
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Live Timber Tree",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 3, "y": 0 },
+        "remaining": 48
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Fallen Timber",
+        "node_kind_id": "fallen_timber",
+        "resource_id": "wood_logs",
+        "position": { "x": 6, "y": 0 },
+        "remaining": 28
+      }
+    ]
+  },
+  {
+    "id": "resource_node_roster",
+    "label": "Resource node roster",
+    "description": "Starter sticks, fallen logs, stump, sapling, live timber, berry bush, wild barley patch, grain, porridge, stone, and primitive cultivation tool placeholders together to compare family separation across the active gathering roster.",
+    "camera": "comparison",
+    "focus": { "x": 4.1, "y": 0.5 },
+    "extent": 11.2,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": -6, "y": 0 },
+        "remaining": 40
+      },
+      {
+        "type": "resource_node",
+        "label": "Wood Logs Node",
+        "resource_id": "wood_logs",
+        "position": { "x": -4, "y": 0 },
+        "remaining": 28
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Forest Stump",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": -1, "y": 0 },
+        "remaining": 0,
+        "forest_stage": "stump"
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Forest Sapling",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 1, "y": 0 },
+        "remaining": 0,
+        "forest_stage": "sapling"
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Live Timber Tree",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 3, "y": 0 },
+        "remaining": 48
+      },
+      {
+        "type": "resource_node",
+        "label": "Berry Bush",
+        "resource_id": "berries",
+        "position": { "x": 5, "y": 0 },
+        "remaining": 24
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Wild Barley Patch",
+        "node_kind_id": "wild_barley_patch",
+        "resource_id": "barley_sheaf",
+        "position": { "x": 7, "y": 0 },
+        "remaining": 8
+      },
+      {
+        "type": "resource_node",
+        "label": "Barley Grain Node",
+        "resource_id": "barley_grain",
+        "position": { "x": 9, "y": 0 },
+        "remaining": 12
+      },
+      {
+        "type": "resource_node",
+        "label": "Barley Porridge Node",
+        "resource_id": "barley_porridge",
+        "position": { "x": 11, "y": 0 },
+        "remaining": 10
+      },
+      {
+        "type": "resource_node",
+        "label": "Stone Node",
+        "resource_id": "stone",
+        "position": { "x": 13, "y": 0 },
+        "remaining": 60
+      },
+      {
+        "type": "resource_node",
+        "label": "Primitive Spud Node",
+        "resource_id": "primitive_spud",
+        "position": { "x": 15, "y": 0 },
+        "remaining": 6
+      }
+    ]
+  },
+  {
+    "id": "cultivated_field_placeholders",
+    "label": "Cultivated barley field placeholders",
+    "description": "Cultivated barley field stages, a mixed-progress field, designation previews, and a nearby wild barley patch together for stage and family separation review.",
+    "camera": "comparison",
+    "focus": { "x": 3.8, "y": 1.0 },
+    "extent": 11.0,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "cultivated_field",
+        "label": "Fallow Field",
+        "crop_id": "barley",
+        "rect": { "x": -6, "y": -2, "width": 2, "height": 2 },
+        "stage": "fallow"
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Plowed Field",
+        "crop_id": "barley",
+        "rect": { "x": -3, "y": -2, "width": 2, "height": 2 },
+        "stage": "plowed"
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Sown Field",
+        "crop_id": "barley",
+        "rect": { "x": 0, "y": -2, "width": 2, "height": 2 },
+        "stage": "sown"
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Tended Field",
+        "crop_id": "barley",
+        "rect": { "x": 3, "y": -2, "width": 2, "height": 2 },
+        "stage": "tended"
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Ready Field",
+        "crop_id": "barley",
+        "rect": { "x": 6, "y": -2, "width": 2, "height": 2 },
+        "stage": "ready_to_harvest"
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Harvested Field",
+        "crop_id": "barley",
+        "rect": { "x": -6, "y": 2, "width": 2, "height": 2 },
+        "stage": "harvested"
+      },
+      {
+        "type": "field_designation_preview",
+        "label": "Valid Field Preview",
+        "rect": { "x": -2, "y": 2, "width": 2, "height": 2 },
+        "valid": true
+      },
+      {
+        "type": "field_designation_preview",
+        "label": "Invalid Field Preview",
+        "rect": { "x": 1, "y": 2, "width": 2, "height": 2 },
+        "valid": false
+      },
+      {
+        "type": "cultivated_field",
+        "label": "Mixed Progress Field",
+        "crop_id": "barley",
+        "rect": { "x": 4, "y": 2, "width": 2, "height": 2 },
+        "stage": "growing",
+        "cells": [
+          {
+            "position": { "x": 4, "y": 2 },
+            "stage": "plowed"
+          },
+          {
+            "position": { "x": 5, "y": 2 },
+            "stage": "sown"
+          },
+          {
+            "position": { "x": 4, "y": 3 },
+            "stage": "ready_to_harvest"
+          },
+          {
+            "position": { "x": 5, "y": 3 },
+            "stage": "harvested"
+          }
+        ]
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Wild Barley Patch",
+        "node_kind_id": "wild_barley_patch",
+        "resource_id": "barley_sheaf",
+        "position": { "x": 8, "y": 2 },
+        "remaining": 8
+      }
+    ]
+  },
+  {
+    "id": "starter_camp_composition",
+    "label": "Starter camp composition",
+    "description": "Small camp composition with stash, hut, campfire site, citizen, and resource nodes.",
+    "camera": "gameplay",
+    "focus": { "x": 0.6, "y": 0.8 },
+    "extent": 7.0,
+    "stage_size": 16.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -3, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -1, "y": -2 }
+      },
+      {
+        "type": "construction_site",
+        "label": "Campfire Site",
+        "building_id": "campfire",
+        "position": { "x": 2, "y": -1 },
+        "blocked": false
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 2, "y": 2 }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen",
+        "world_position": { "x": 0.2, "y": 2.4 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 5, "y": 1 },
+        "remaining": 58
+      }
+    ]
+  },
+  {
+    "id": "human_camp_readability",
+    "label": "Human camp readability",
+    "description": "Gameplay-framed camp with multiple citizens competing with huts, stash, campfire, and nodes for attention.",
+    "camera": "gameplay",
+    "focus": { "x": 1.1, "y": 0.9 },
+    "extent": 8.6,
+    "stage_size": 19.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -2, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 1, "y": -1 }
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 1 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Left",
+        "world_position": { "x": -0.8, "y": 2.8 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Center",
+        "world_position": { "x": 1.5, "y": 1.1 },
+        "life_state": "alive",
+        "pose_id": "carrying"
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Right",
+        "world_position": { "x": 3.9, "y": -0.1 },
+        "life_state": "alive",
+        "pose_id": "working"
+      }
+    ]
+  },
+  {
+    "id": "human_activity_crowd",
+    "label": "Human activity crowd",
+    "description": "Gameplay-framed mixed-activity crowd with walking, carrying, and working citizens posed against camp props.",
+    "camera": "gameplay",
+    "focus": { "x": 1.2, "y": 0.9 },
+    "extent": 8.8,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -2, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 1, "y": -1 }
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "building",
+        "label": "Drying Rack",
+        "building_id": "drying_rack",
+        "position": { "x": 6, "y": -1 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 2 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Idle",
+        "world_position": { "x": -0.7, "y": 2.8 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": { "locomotion": { "root_yaw": -0.25 } }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Walking",
+        "world_position": { "x": 1.5, "y": 1.4 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.78,
+            "locomotion_blend": 1.0,
+            "gait_phase": 1.5707963267948966
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carrying",
+        "world_position": { "x": 3.8, "y": -0.1 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.34,
+            "locomotion_blend": 0.95,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Working",
+        "world_position": { "x": 4.9, "y": 2.1 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.52 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "human_crowd_overlap",
+    "label": "Human crowd overlap",
+    "description": "Gameplay-framed crowd with crossing paths and partial citizen occlusion against camp props.",
+    "camera": "gameplay",
+    "focus": { "x": 1.0, "y": 0.9 },
+    "extent": 8.4,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -3, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -1, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 2, "y": -1 }
+      },
+      {
+        "type": "building",
+        "label": "Drying Rack",
+        "building_id": "drying_rack",
+        "position": { "x": 5, "y": 0 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 2 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carry Occluded",
+        "world_position": { "x": -2.0, "y": 0.3 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.28,
+            "locomotion_blend": 0.7,
+            "gait_phase": 0.7853981633974483
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Crossing Left",
+        "world_position": { "x": -0.3, "y": 1.2 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.86,
+            "locomotion_blend": 1.0,
+            "gait_phase": 1.5707963267948966
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Crossing Right",
+        "world_position": { "x": 0.3, "y": 1.0 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": -0.88,
+            "locomotion_blend": 0.95,
+            "gait_phase": 4.71238898038469
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Working Campfire",
+        "world_position": { "x": 1.8, "y": -0.1 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.54 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Idle Rear",
+        "world_position": { "x": 3.6, "y": 2.1 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": { "locomotion": { "root_yaw": -0.2 } }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Walk Rear",
+        "world_position": { "x": 4.6, "y": 0.9 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.52,
+            "locomotion_blend": 1.0,
+            "gait_phase": 2.356194490192345
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "active_build_preview",
+    "label": "Active build preview",
+    "description": "Gameplay-framed expansion state with a live crafter's-hut build preview anchored beside the opening camp.",
+    "camera": "gameplay",
+    "focus": { "x": 1.8, "y": 1.0 },
+    "extent": 8.8,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -2, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 1, "y": -1 }
+      },
+      {
+        "type": "build_preview",
+        "label": "Crafter's Hut Preview",
+        "building_id": "crafters_hut",
+        "anchor": { "x": 4, "y": 0 },
+        "valid": true
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 2 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carrying Materials",
+        "world_position": { "x": 1.7, "y": 1.5 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.42,
+            "locomotion_blend": 0.92,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      { "label": "Build Panel Open", "kind": "hud:management_panel:build" },
+      { "label": "Placement Valid", "kind": "hud:build_status:valid_preview" }
+    ]
+  },
+  {
+    "id": "invalid_build_preview",
+    "label": "Invalid build preview",
+    "description": "Gameplay-framed blocked placement state with an invalid crafter's-hut preview overlapping the opening camp.",
+    "camera": "gameplay",
+    "focus": { "x": 0.8, "y": 0.9 },
+    "extent": 8.6,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -2, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 1, "y": -1 }
+      },
+      {
+        "type": "build_preview",
+        "label": "Crafter's Hut Preview",
+        "building_id": "crafters_hut",
+        "anchor": { "x": -1, "y": -2 },
+        "valid": false
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 2 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Repositioning",
+        "world_position": { "x": 1.6, "y": 1.5 },
+        "life_state": "alive",
+        "pose_id": "idle",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.38,
+            "locomotion_blend": 0.84,
+            "gait_phase": 1.5707963267948966
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      { "label": "Build Panel Open", "kind": "hud:management_panel:build" },
+      {
+        "label": "Placement Invalid",
+        "kind": "hud:build_status:invalid_preview"
+      }
+    ]
+  },
+  {
+    "id": "selected_storage_hut",
+    "label": "Selected storage hut",
+    "description": "Gameplay-framed storage scene with a selected storage hut and nearby hauling workers to review inspectable focus in context.",
+    "camera": "gameplay",
+    "focus": { "x": 1.5, "y": 1.0 },
+    "extent": 8.8,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -2, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "building_selection_marker",
+        "label": "Storage Hut Selected",
+        "building_id": "storage_hut",
+        "anchor": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Wood Logs Node",
+        "resource_id": "wood_logs",
+        "position": { "x": 6, "y": 2 },
+        "remaining": 28
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Hauling Logs",
+        "world_position": { "x": 1.4, "y": 1.4 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.38,
+            "locomotion_blend": 0.95,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Queueing Storage",
+        "world_position": { "x": 4.9, "y": 0.9 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": -0.12,
+            "locomotion_blend": 0.68,
+            "gait_phase": 0.7853981633974483
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      {
+        "label": "Inspection: Storage Hut",
+        "kind": "hud:inspection:building_storage_hut"
+      }
+    ]
+  },
+  {
+    "id": "selected_crafters_hut",
+    "label": "Selected crafter's hut",
+    "description": "Gameplay-framed workstation scene with a selected crafter's hut, nearby supply, and active workers to review workstation inspection state in context.",
+    "camera": "gameplay",
+    "focus": { "x": 2.6, "y": 1.0 },
+    "extent": 8.6,
+    "stage_size": 20.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Crafter's Hut",
+        "building_id": "crafters_hut",
+        "position": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "building_selection_marker",
+        "label": "Crafter's Hut Selected",
+        "building_id": "crafters_hut",
+        "anchor": { "x": 3, "y": 2 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 6, "y": 3 },
+        "remaining": 58
+      },
+      {
+        "type": "resource_node",
+        "label": "Stone Node",
+        "resource_id": "stone",
+        "position": { "x": 6, "y": 1 },
+        "remaining": 60
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carrying Stone",
+        "world_position": { "x": 1.4, "y": 1.4 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.38,
+            "locomotion_blend": 0.92,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Working Bench",
+        "world_position": { "x": 4.6, "y": 0.7 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.24 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      {
+        "label": "Inspection: Crafter's Hut Workbench",
+        "kind": "hud:inspection:building_crafters_hut_workbench"
+      }
+    ]
+  },
+  {
+    "id": "selected_campfire_site",
+    "label": "Selected campfire site",
+    "description": "Gameplay-framed construction scene with a selected campfire site and nearby workers to review inspectable build targets in context.",
+    "camera": "gameplay",
+    "focus": { "x": 1.3, "y": 0.9 },
+    "extent": 8.4,
+    "stage_size": 19.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -3, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -1, "y": -2 }
+      },
+      {
+        "type": "construction_site",
+        "label": "Campfire Site",
+        "building_id": "campfire",
+        "position": { "x": 2, "y": -1 },
+        "blocked": false
+      },
+      {
+        "type": "construction_site_selection_marker",
+        "label": "Campfire Site Selected",
+        "building_id": "campfire",
+        "anchor": { "x": 2, "y": -1 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Sticks Node",
+        "resource_id": "sticks",
+        "position": { "x": 5, "y": 1 },
+        "remaining": 58
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Delivering Materials",
+        "world_position": { "x": 0.7, "y": 1.8 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.46,
+            "locomotion_blend": 0.94,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Tending Site",
+        "world_position": { "x": 2.4, "y": 0.2 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.22 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      {
+        "label": "Inspection: Campfire Site",
+        "kind": "hud:inspection:construction_site_campfire"
+      }
+    ]
+  },
+  {
+    "id": "storage_pressure_camp",
+    "label": "Storage pressure camp",
+    "description": "Gameplay-framed storage-pressure state with hauling workers, crowded supply nodes, and saturated camp logistics.",
+    "camera": "gameplay",
+    "focus": { "x": 2.2, "y": 1.1 },
+    "extent": 9.4,
+    "stage_size": 22.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 0, "y": 2 }
+      },
+      {
+        "type": "building",
+        "label": "Crafter's Hut",
+        "building_id": "crafters_hut",
+        "position": { "x": 4, "y": 1 }
+      },
+      {
+        "type": "building",
+        "label": "Drying Rack",
+        "building_id": "drying_rack",
+        "position": { "x": 7, "y": -1 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Wood Logs Node",
+        "resource_id": "wood_logs",
+        "position": { "x": 6, "y": 3 },
+        "remaining": 28
+      },
+      {
+        "type": "resource_node",
+        "label": "Stone Node",
+        "resource_id": "stone",
+        "position": { "x": 8, "y": 1 },
+        "remaining": 60
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carry Stack A",
+        "world_position": { "x": 0.8, "y": 1.4 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.24,
+            "locomotion_blend": 0.95,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carry Stack B",
+        "world_position": { "x": 3.2, "y": 0.5 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.46,
+            "locomotion_blend": 0.9,
+            "gait_phase": 1.5707963267948966
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carry Stack C",
+        "world_position": { "x": 5.7, "y": 0.8 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": -0.18,
+            "locomotion_blend": 0.62,
+            "gait_phase": 0.7853981633974483
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Working Output",
+        "world_position": { "x": 4.9, "y": 2.4 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.48 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      }
+    ],
+    "ui_contracts": [
+      {
+        "label": "Warning Banner: Storage Pressure",
+        "kind": "hud:warning_banner:storage_pressure"
+      }
+    ]
+  },
+  {
+    "id": "winter_pressure_camp",
+    "label": "Winter pressure camp",
+    "description": "Gameplay-framed winter-prep state with preserved food, hauling workers, and camp infrastructure under seasonal reserve pressure.",
+    "camera": "gameplay",
+    "focus": { "x": 2.0, "y": 1.0 },
+    "extent": 9.6,
+    "stage_size": 22.0,
+    "objects": [
+      {
+        "type": "starter_stash",
+        "label": "Starter Stash",
+        "position": { "x": -4, "y": 0 }
+      },
+      {
+        "type": "building",
+        "label": "Hut",
+        "building_id": "hut",
+        "position": { "x": -3, "y": -2 }
+      },
+      {
+        "type": "building",
+        "label": "Campfire",
+        "building_id": "campfire",
+        "position": { "x": 0, "y": -1 }
+      },
+      {
+        "type": "building",
+        "label": "Storage Hut",
+        "building_id": "storage_hut",
+        "position": { "x": 1, "y": 2 }
+      },
+      {
+        "type": "building",
+        "label": "Drying Rack",
+        "building_id": "drying_rack",
+        "position": { "x": 5, "y": 0 }
+      },
+      {
+        "type": "resource_node",
+        "label": "Dried Fish Reserve",
+        "resource_id": "dried_fish",
+        "position": { "x": 7, "y": 1 },
+        "remaining": 18
+      },
+      {
+        "type": "resource_node",
+        "label": "Wood Logs Node",
+        "resource_id": "wood_logs",
+        "position": { "x": 8, "y": 3 },
+        "remaining": 24
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Carrying Rations",
+        "world_position": { "x": 1.0, "y": 1.4 },
+        "life_state": "alive",
+        "pose_id": "carrying",
+        "motion": {
+          "locomotion": {
+            "root_yaw": 0.28,
+            "locomotion_blend": 0.9,
+            "gait_phase": 2.356194490192345
+          },
+          "activity": {
+            "carry_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen Tending Rack",
+        "world_position": { "x": 5.2, "y": 0.2 },
+        "life_state": "alive",
+        "pose_id": "working",
+        "motion": {
+          "locomotion": { "root_yaw": -0.34 },
+          "activity": {
+            "activity_phase": 1.5707963267948966,
+            "work_blend": 1.0
+          }
+        }
+      },
+      {
+        "type": "citizen",
+        "label": "Citizen By Fire",
+        "world_position": { "x": -0.2, "y": 0.6 },
+        "life_state": "alive",
+        "pose_id": "idle"
+      }
+    ],
+    "ui_contracts": [
+      {
+        "label": "Warning Banner: Winter Pressure",
+        "kind": "hud:warning_banner:winter_pressure"
+      },
+      {
+        "label": "Target Summary: Winter Food Reserve",
+        "kind": "hud:target_summary:winter_food_reserve"
+      }
+    ]
+  },
+  {
+    "id": "exploration_fog_normal",
+    "label": "Exploration fog normal",
+    "description": "Gameplay-framed exploration scene with a mixed discovered frontier, normal fogged terrain, and hidden undiscovered sources.",
+    "camera": "gameplay",
+    "focus": { "x": 3.5, "y": 2.2 },
+    "extent": 7.8,
+    "stage_size": 12.0,
+    "ground": {
+      "dimensions": { "width": 10, "height": 8 },
+      "starter_clearing": { "x": 1, "y": 1, "width": 3, "height": 2 },
+      "terrain_features": [
+        {
+          "terrain_id": "water",
+          "rect": { "x": 0, "y": 5, "width": 4, "height": 2 }
+        },
+        {
+          "terrain_id": "dense_forest",
+          "rect": { "x": 5, "y": 1, "width": 4, "height": 3 }
+        },
+        {
+          "terrain_id": "ridge",
+          "rect": { "x": 7, "y": 5, "width": 2, "height": 2 }
+        }
+      ],
+      "discovered_rects": [
+        { "x": 0, "y": 0, "width": 5, "height": 8 },
+        { "x": 5, "y": 2, "width": 1, "height": 2 }
+      ],
+      "visible_rects": [{ "x": 1, "y": 1, "width": 4, "height": 3 }],
+      "presentation_mode": "normal"
+    },
+    "objects": [
+      {
+        "type": "authored_resource_node",
+        "label": "Discovered Timber Node",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 3, "y": 3 },
+        "remaining": 12
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Hidden Timber Node",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 8, "y": 3 },
+        "remaining": 12,
+        "presentation": "hidden"
+      },
+      {
+        "type": "wildlife",
+        "label": "Visible Deer",
+        "world_position": { "x": 3.6, "y": 5.2 },
+        "species_id": "deer",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": -0.24 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Hidden Wild Pig",
+        "world_position": { "x": 8.0, "y": 5.4 },
+        "species_id": "wild_pig",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": 0.36 },
+        "presentation": "hidden"
+      }
+    ]
+  },
+  {
+    "id": "exploration_fog_debug",
+    "label": "Exploration fog debug",
+    "description": "Gameplay-framed exploration scene with the same frontier shown in debug full vision, keeping undiscovered terrain dimmed and hidden sources ghosted.",
+    "camera": "gameplay",
+    "focus": { "x": 3.5, "y": 2.2 },
+    "extent": 7.8,
+    "stage_size": 12.0,
+    "ground": {
+      "dimensions": { "width": 10, "height": 8 },
+      "starter_clearing": { "x": 1, "y": 1, "width": 3, "height": 2 },
+      "terrain_features": [
+        {
+          "terrain_id": "water",
+          "rect": { "x": 0, "y": 5, "width": 4, "height": 2 }
+        },
+        {
+          "terrain_id": "dense_forest",
+          "rect": { "x": 5, "y": 1, "width": 4, "height": 3 }
+        },
+        {
+          "terrain_id": "ridge",
+          "rect": { "x": 7, "y": 5, "width": 2, "height": 2 }
+        }
+      ],
+      "discovered_rects": [
+        { "x": 0, "y": 0, "width": 5, "height": 8 },
+        { "x": 5, "y": 2, "width": 1, "height": 2 }
+      ],
+      "visible_rects": [{ "x": 1, "y": 1, "width": 4, "height": 3 }],
+      "presentation_mode": "debug_full_vision"
+    },
+    "objects": [
+      {
+        "type": "authored_resource_node",
+        "label": "Discovered Timber Node",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 3, "y": 3 },
+        "remaining": 12
+      },
+      {
+        "type": "authored_resource_node",
+        "label": "Hidden Timber Node",
+        "node_kind_id": "timber_tree",
+        "resource_id": "wood_logs",
+        "position": { "x": 8, "y": 3 },
+        "remaining": 12,
+        "presentation": "ghosted"
+      },
+      {
+        "type": "wildlife",
+        "label": "Visible Deer",
+        "world_position": { "x": 3.6, "y": 5.2 },
+        "species_id": "deer",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": -0.24 }
+      },
+      {
+        "type": "wildlife",
+        "label": "Hidden Wild Pig",
+        "world_position": { "x": 8.0, "y": 5.4 },
+        "species_id": "wild_pig",
+        "life_state": "alive",
+        "maturity_stage": "adult",
+        "motion": { "root_yaw": 0.36 },
+        "presentation": "ghosted"
+      }
+    ]
+  }
+]
